@@ -1,23 +1,21 @@
 # SwimmingPool
 
-ASP.NET Core MVC project (.NET 8) for the task "swimming pool" (swimingpool-02.14). It is made with the template "ASP.NET Core Web App (Model-View-Controller)" in Visual Studio.
+ASP.NET Core MVC web site for the task "swimming pool" (swimingpool-02.14). It is made in Visual Studio with the template "ASP.NET Core Web App (Model-View-Controller)".
 
 ## How to run
 
 ```bash
-cd "swimingpool-02.14/SwimmingPool"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/MVC/Task MVC-22.10.2026/swimingpool-02.14/SwimmingPool"
 dotnet run
 ```
 
 Then open the address from the terminal (for example `http://localhost:5xxx`).
 
-In VS Code: `code "swimingpool-02.14"`
+## Files
 
-## Structure
-
-- `SwimmingPool.sln` - the solution file
-- `SwimmingPool/Controllers/` - the controllers (`HomeController`)
-- `SwimmingPool/Models/` - the models
-- `SwimmingPool/Views/` - the views (Razor `.cshtml`)
-- `SwimmingPool/wwwroot/` - static files (CSS, JS, Bootstrap)
-- `SwimmingPool/Program.cs` - starts and sets up the app
+- `SwimmingPool.sln` - solution file
+- `SwimmingPool/Controllers/` - controllers (`HomeController`)
+- `SwimmingPool/Models/` - models
+- `SwimmingPool/Views/` - views (Razor `.cshtml`)
+- `SwimmingPool/wwwroot/` - CSS, JS and Bootstrap
+- `SwimmingPool/Program.cs` - starts the site

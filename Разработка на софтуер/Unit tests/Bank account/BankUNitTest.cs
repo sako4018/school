@@ -83,7 +83,7 @@ public class BankTest
         account.Deposit(50m);
         Assert.That(
             () => account.WithDraw(80m),
-            Throws.TypeOf<InvalidOperationException>().With.Message.EqualTo("Insufficient funds for this withdrawal")
+            Throws.TypeOf<InvalidOperationException>().With.Message.EqualTo("Not enough money")
         );
         Assert.That(account.Balance, Is.EqualTo(50m));
     }

@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 class Book
 {
     public string Title { get; set; }
@@ -16,7 +15,14 @@ class Library
     private List<Book> books = new List<Book>();
     private Book FindBook(string title)
     {
-        return books.FirstOrDefault(b => string.Equals(b.Title, title, StringComparison.OrdinalIgnoreCase));
+        foreach (Book b in books)
+        {
+            if (b.Title.ToLower() == title.ToLower())
+            {
+                return b;
+            }
+        }
+        return null;
     }
     public void AddBook(string title)
     {
@@ -27,7 +33,7 @@ class Library
     }
     public void BorrowBook(string title)
     {
-        var book = FindBook(title);
+        Book book = FindBook(title);
         if (book == null)
         {
             Console.WriteLine("Book not found.");
@@ -43,7 +49,7 @@ class Library
     }
     public void ReturnBook(string title)
     {
-        var book = FindBook(title);
+        Book book = FindBook(title);
         if (book == null)
         {
             Console.WriteLine("Book not found.");
@@ -59,14 +65,29 @@ class Library
     }
     public void ShowAvailable()
     {
-        var available = books.Where(b => b.IsBorrowed == false);
         Console.WriteLine("Available books:");
-        foreach (var b in available)
-            Console.WriteLine(b.Title);
+        foreach (Book b in books)
+        {
+            if (b.IsBorrowed == false)
+            {
+                Console.WriteLine(b.Title);
+            }
+        }
     }
     public void SortBooks()
     {
-        books = books.OrderBy(b => b.Title, StringComparer.OrdinalIgnoreCase).ToList();
+        for (int i = 0; i < books.Count - 1; i++)
+        {
+            for (int j = 0; j < books.Count - 1 - i; j++)
+            {
+                if (string.Compare(books[j].Title, books[j + 1].Title, true) > 0)
+                {
+                    Book temp = books[j];
+                    books[j] = books[j + 1];
+                    books[j + 1] = temp;
+                }
+            }
+        }
     }
 }
 class Program

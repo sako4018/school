@@ -1,14 +1,15 @@
 # ConsoleApp
 
-C# console app (.NET 8). For now it only has a small test code.
+Small C# program. For now it has only a little test code.
 
 ## How to run
 
 ```bash
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/Unit tests/First unit test"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Program.cs` - start point (`Main`)
-- `ConsoleApp.csproj` - project settings (`net8.0`)
+- `Program.cs` - start of the program (`Main`)
+- `ConsoleApp.csproj` - project settings

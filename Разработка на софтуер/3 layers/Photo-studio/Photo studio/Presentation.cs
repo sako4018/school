@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Runtime.InteropServices;
 using System.Security.Cryptography.X509Certificates;
 using System.Text;
@@ -16,7 +15,7 @@ namespace Photo_studio
             int numOfPic = Convert.ToInt32(Console.ReadLine());
             if (numOfPic <= 0 || numOfPic > 5000)
             {
-                Console.WriteLine("Invalid number of pictures.");
+                Console.WriteLine("Wrong number of pictures.");
                 return;
             }
             else
@@ -25,7 +24,7 @@ namespace Photo_studio
                 int standart = Convert.ToInt32(Console.ReadLine());
                 if (standart != 1 && standart != 2)
                 {
-                    Console.WriteLine("Invalid standard.");
+                    Console.WriteLine("Wrong standard.");
                     return;
                 }
                 Business business = new Business();

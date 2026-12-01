@@ -21,7 +21,7 @@ class InventoryManager
     {
         if (quantity < 0)
         {
-            Console.WriteLine("Quantity cannot be negative");
+            Console.WriteLine("Quantity can not be negative");
             return;
         }
         items.Add(new InventoryItem(name, quantity)); 

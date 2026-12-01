@@ -1,21 +1,17 @@
 # LibraryBookTracker (04.09)
 
-Console app (C#, .NET 8) for a debugging exercise: add, borrow and return books, show available books and sort.
+Small C# program for a debugging exercise: you add, borrow and return books. You also show the free books and sort them.
 
-The start code is from the task and has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "LibraryBookTracker"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.09/LibraryBookTracker"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-LibraryBookTracker/
-├── LibraryBookTracker.csproj   # project settings (net8.0)
-├── Program.cs  # start code
-└── README.md
-```
+- `LibraryBookTracker.csproj` - project settings
+- `Program.cs` - start code

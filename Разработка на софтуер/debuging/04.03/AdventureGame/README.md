@@ -1,21 +1,17 @@
 # AdventureGame (04.03)
 
-Console app (C#, .NET 8) for a debugging exercise: a game on 5x5 map with commands up, down, left, right and quit.
+Small C# program for a debugging exercise: a game on a 5x5 map. The commands are up, down, left, right and quit.
 
-The start code is from the task and has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "AdventureGame"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.03/AdventureGame"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-AdventureGame/
-├── AdventureGame.csproj   # project settings (net8.0)
-├── Program.cs  # start code
-└── README.md
-```
+- `AdventureGame.csproj` - project settings
+- `Program.cs` - start code

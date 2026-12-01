@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -14,7 +13,15 @@ namespace Photo_studio
         {
             if (numOfPic <= 19)
             {
-                int perPic = standart == 2 ? dal.BasicHighTime() : dal.BasicStandartTime();
+                int perPic;
+                if (standart == 2)
+                {
+                    perPic = dal.BasicHighTime();
+                }
+                else
+                {
+                    perPic = dal.BasicStandartTime();
+                }
                 return dal.BasicStartTime() + numOfPic * perPic;
             }
             else if (numOfPic >= 20 && numOfPic < 100)

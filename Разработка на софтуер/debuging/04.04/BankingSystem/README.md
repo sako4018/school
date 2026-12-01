@@ -1,21 +1,17 @@
 # BankingSystem (04.04)
 
-Console app (C#, .NET 8) for a debugging exercise: a simple bank system with commands deposit, withdraw, balance and quit.
+Small C# program for a debugging exercise: a simple bank. The commands are deposit, withdraw, balance and quit.
 
-The start code is from the task and has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "BankingSystem"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.04/BankingSystem"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-BankingSystem/
-├── BankingSystem.csproj   # project settings (net8.0)
-├── Program.cs  # start code
-└── README.md
-```
+- `BankingSystem.csproj` - project settings
+- `Program.cs` - start code

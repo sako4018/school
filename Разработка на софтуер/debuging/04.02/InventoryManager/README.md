@@ -1,21 +1,17 @@
 # InventoryManager
 
-Console app (C#, .NET 8) for a debugging exercise. The program is a simple store: it adds items, removes items and shows them.
+Small C# program for a debugging exercise: a simple store. It adds items, removes items and shows them.
 
-The start code has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "InventoryManager"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.02/InventoryManager"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-InventoryManager/
-├── InventoryManager.csproj   # project settings (net8.0)
-├── Program.cs                # classes InventoryItem, InventoryManager and Program
-└── README.md
-```
+- `InventoryManager.csproj` - project settings
+- `Program.cs` - classes `InventoryItem`, `InventoryManager` and `Program`

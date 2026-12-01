@@ -17,7 +17,7 @@ class Program
         }
         else
         {
-            System.Console.WriteLine("Amount must be positive. ");
+            System.Console.WriteLine("Amount must be more than 0. ");
         }
     }
 }

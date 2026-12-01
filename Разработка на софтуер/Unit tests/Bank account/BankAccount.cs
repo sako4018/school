@@ -14,7 +14,7 @@ public class BankAccount
     {
         if (balance < 0)
         {
-            throw new ArgumentOutOfRangeException(nameof(balance), "Balance cannot be negative");
+            throw new ArgumentOutOfRangeException("balance", "Balance can not be negative");
         }
         Balance = balance;
     }
@@ -22,7 +22,7 @@ public class BankAccount
     {
         if (amount <= 0)
         {
-            throw new ArgumentOutOfRangeException("amount", "Deposit amount must be positive");
+            throw new ArgumentOutOfRangeException("amount", "Deposit must be more than 0");
         }
         Balance += amount;
     }
@@ -30,11 +30,11 @@ public class BankAccount
     {
         if(amount <= 0)
         {
-            throw new ArgumentOutOfRangeException("amount", "Withdraw amount must be positive");
+            throw new ArgumentOutOfRangeException("amount", "Withdraw must be more than 0");
         }
         if(amount > Balance)
         {
-            throw new InvalidOperationException("Insufficient funds for this withdrawal");
+            throw new InvalidOperationException("Not enough money");
         }
         Balance -= amount;
     }

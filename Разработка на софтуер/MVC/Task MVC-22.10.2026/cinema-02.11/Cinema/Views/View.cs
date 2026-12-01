@@ -25,6 +25,6 @@ class View
 
     public void ShowError()
     {
-        System.Console.WriteLine("Invalid input!");
+        System.Console.WriteLine("Wrong input!");
     }
 }

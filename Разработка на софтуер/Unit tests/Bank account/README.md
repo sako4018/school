@@ -1,15 +1,18 @@
 # BankAccount
 
-Console app (C#, .NET 8) for practice with unit tests.
+Small C# program for practice with unit tests.
 
 ## How to run
 
 ```bash
-cd "BankAccount"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/Unit tests/Bank account"
 dotnet run
+dotnet test
 ```
 
-## Structure
+## Files
 
-- `Program.cs` - start point of the program (`Main`)
+- `BankAccount.cs` - the class `BankAccount`
+- `Program.cs` - start of the program (`Main`)
+- `BankUNitTest.cs` and `BankTest.cs` - the tests
 - `BankAccount.csproj` - project settings

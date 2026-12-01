@@ -18,18 +18,18 @@ class BankAccount
         }
         else
         {
-            Console.WriteLine("Deposit amount must be positive!");
+            Console.WriteLine("Deposit must be more than 0!");
         }
     }
     public void Withdraw(decimal amount)
     {
         if (amount <= 0)
         {
-            Console.WriteLine("Withdraw amount must be positive!");
+            Console.WriteLine("Withdraw must be more than 0!");
         }
         else if (amount > Balance)
         {
-            Console.WriteLine("Insufficient funds!");
+            Console.WriteLine("Not enough money!");
         }
         else
         {
@@ -55,7 +55,7 @@ class BankingSystem
         }
         if (!decimal.TryParse(input, NumberStyles.AllowLeadingSign | NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture, out amount))
         {
-            Console.WriteLine("Invalid amount!");
+            Console.WriteLine("Wrong amount!");
             return false;
         }
         return true;

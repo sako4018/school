@@ -1,21 +1,17 @@
 # StudentGrades (04.06)
 
-Console app (C#, .NET 8) for a debugging exercise: enter number of grades and the grades, then count the average grade.
+Small C# program for a debugging exercise: you enter the number of grades and the grades. The program counts the average grade.
 
-The start code is from the task and has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "StudentGrades"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.06/StudentGrades"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-StudentGrades/
-├── StudentGrades.csproj   # project settings (net8.0)
-├── Program.cs  # start code
-└── README.md
-```
+- `StudentGrades.csproj` - project settings
+- `Program.cs` - start code

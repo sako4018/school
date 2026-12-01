@@ -16,7 +16,7 @@ class Scoreboard
     public void AddPlayer(string name, int score)
     {
         if (score < 0)
-            Console.WriteLine("Score cannot be negative");
+            Console.WriteLine("Score can not be negative");
         else
             players.Add(new Player(name, score));
     }
@@ -50,7 +50,7 @@ class Scoreboard
     public void SearchPlayer(string name)
     {
         bool found = false;
-        foreach (var p in players)
+        foreach (Player p in players)
         {
             if (p.Name.ToLower() == name.ToLower())
             {
@@ -102,7 +102,7 @@ class Program
                 string name = Console.ReadLine();
                 if (name == null || name.Trim() == "")
                 {
-                    Console.WriteLine("Name cannot be empty!");
+                    Console.WriteLine("Name can not be empty!");
                     continue;
                 }
                 Console.Write("Enter score: ");

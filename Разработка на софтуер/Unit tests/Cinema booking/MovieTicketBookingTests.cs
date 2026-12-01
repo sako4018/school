@@ -55,7 +55,7 @@ public class MovieTicketBookingTests
     [Test]
     public void Constructor_NullName_Throws()
     {
-        Assert.Throws<ArgumentException>(() => new MovieTicketBooking(null!, 10, 10m));
+        Assert.Throws<ArgumentException>(() => new MovieTicketBooking(null, 10, 10m));
     }
 
     [Test]

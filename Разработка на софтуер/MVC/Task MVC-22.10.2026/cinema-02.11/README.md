@@ -1,23 +1,21 @@
 # Cinema
 
-ASP.NET Core MVC project (.NET 8) for the task "cinema" (cinema-02.11). It is made with the template "ASP.NET Core Web App (Model-View-Controller)" in Visual Studio.
+ASP.NET Core MVC web site for the task "cinema" (cinema-02.11). It is made in Visual Studio with the template "ASP.NET Core Web App (Model-View-Controller)".
 
 ## How to run
 
 ```bash
-cd "cinema-02.11/Cinema"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/MVC/Task MVC-22.10.2026/cinema-02.11/Cinema"
 dotnet run
 ```
 
 Then open the address from the terminal (for example `http://localhost:5xxx`).
 
-In VS Code: `code "cinema-02.11"`
+## Files
 
-## Structure
-
-- `Cinema.sln` - the solution file
-- `Cinema/Controllers/` - the controllers (`HomeController`)
-- `Cinema/Models/` - the models
-- `Cinema/Views/` - the views (Razor `.cshtml`)
-- `Cinema/wwwroot/` - static files (CSS, JS, Bootstrap)
-- `Cinema/Program.cs` - starts and sets up the app
+- `Cinema.sln` - solution file
+- `Cinema/Controllers/` - controllers (`HomeController`)
+- `Cinema/Models/` - models
+- `Cinema/Views/` - views (Razor `.cshtml`)
+- `Cinema/wwwroot/` - CSS, JS and Bootstrap
+- `Cinema/Program.cs` - starts the site

@@ -1,21 +1,17 @@
 # Scoreboard (04.07)
 
-Console app (C#, .NET 8) for a debugging exercise: scoreboard of players with commands add, show, top, search, average and quit.
+Small C# program for a debugging exercise: a scoreboard of players. The commands are add, show, top, search, average and quit.
 
-The start code is from the task and has mistakes on purpose. You need to find and fix them.
+The program has mistakes on purpose. You need to find and fix them.
 
 ## How to run
 
 ```bash
-cd "Scoreboard"
+cd "$HOME/Desktop/Developer/училище/Разработка на софтуер/debuging/04.07/Scoreboard"
 dotnet run
 ```
 
-## Structure
+## Files
 
-```
-Scoreboard/
-├── Scoreboard.csproj   # project settings (net8.0)
-├── Program.cs  # start code
-└── README.md
-```
+- `Scoreboard.csproj` - project settings
+- `Program.cs` - start code
