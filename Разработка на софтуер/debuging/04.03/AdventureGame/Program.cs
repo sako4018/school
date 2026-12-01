@@ -13,7 +13,6 @@ class Player
     public bool Move(string direction, int mapWidth, int mapHeight) // 
     {
         int newX = X; // 
-        int newY = Y;
         if (direction == "up")
             newY++;
         else if (direction == "down")
@@ -25,12 +24,12 @@ class Player
         else
         {
             Console.WriteLine("Unknown direction!");
-            return false; //
+            return false; // FIX: invalid command is not a move (no damage)
         }
-        if (newX < 0 || newX >= mapWidth || newY < 0 || newY >= mapHeight) //
+        if (newX < 0 || newX >= mapWidth || newY < 0 || newY >= mapHeight) // FIX: player cannot leave the 5x5 map
         {
             Console.WriteLine("You can't go outside the map!");
-            return false; //
+            return false; // FIX: refused move is not a move (no damage)
         }
         X = newX;
         Y = newY;
@@ -63,7 +62,7 @@ class AdventureGame
             if (player.Move(command, mapWidth, mapHeight)) // 
             {
                 int damage = random.Next(0, 20);
-                player.Health -= damage;
+                player.Health -= damage; 
                 if (player.Health < 0) // 
                 {
                     player.Health = 0;
