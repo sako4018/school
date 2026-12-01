@@ -38,7 +38,7 @@ namespace ChildClasses
         }
         public void DisplayGrade()
         {
-            System.Console.WriteLine($"{Name} is studyng in {Grade} grade");
+            System.Console.WriteLine($"{Name} studies in grade {Grade}");
         }
     }
     class Program

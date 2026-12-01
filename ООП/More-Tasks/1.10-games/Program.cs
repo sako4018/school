@@ -168,7 +168,14 @@ class Program
 
         Console.WriteLine("Most played game:");
         Game mostPlayed = library.GetMostPlayedGame();
-        Console.WriteLine(mostPlayed != null ? mostPlayed.Title : "none");
+        if (mostPlayed != null)
+        {
+            Console.WriteLine(mostPlayed.Title);
+        }
+        else
+        {
+            Console.WriteLine("none");
+        }
 
         Console.WriteLine("Average rating:");
         Console.WriteLine(library.GetAverageRating().ToString("F2"));
@@ -181,6 +188,13 @@ class Program
         library.RemoveGame("CS");
         library.DisplayAllGames();
 
-        Console.WriteLine("Find missing game: " + (library.FindGame("Tetris") != null ? "found" : "none"));
+        if (library.FindGame("Tetris") != null)
+        {
+            Console.WriteLine("Find missing game: found");
+        }
+        else
+        {
+            Console.WriteLine("Find missing game: none");
+        }
     }
 }

@@ -1,6 +1,6 @@
 # Task_03_12
 
-C# console app (.NET 8) for task 03.12 "Generics - exercise" from unit 3: generic types (OOP).
+Small C# program for task 03.12 "Generics - exercise" from unit 3 (generics).
 
 ## Task
 
@@ -23,7 +23,7 @@ cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.12"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Task_03_12.csproj` - project file (.NET 8, console app)
-- `Program.cs` - start point with the `Main` method
+- `Task_03_12.csproj` - project settings
+- `Program.cs` - classes and `Main`

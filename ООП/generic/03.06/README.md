@@ -1,12 +1,12 @@
 # Task_03_06
 
-Console app in C# (.NET 8) for task 03.06 "Generics exercise": generic types (OOP).
+Small C# program for task 03.06 "Generics exercise".
 
 ## Task
 
-Interfaces `IAnimal`, `IMammal` and `Animal_food`, classes `Bird` and `Cow` and collection `Generic_class<T>` with read only indexer. All objects are in `Generic_class<IAnimal>` and we go through them with `for`. The type is found with `is Bird` and `is Cow`, and `IsBabyMammal` and `Animal_food` are read only after check with `is`. The task is in Classroom, "Generics tasks".
+Interfaces `IAnimal`, `IMammal` and `Animal_food`. Classes `Bird` and `Cow`. Collection `Generic_class<T>` with an indexer that only reads. All animals are in `Generic_class<IAnimal>` and we go through them with `for`. We check the type with `is`, then we change it to `IMammal` or `Animal_food` to read the data. The task is in Classroom, "Generics tasks".
 
-The program has no input. It shows an empty collection and a wrong index too.
+The program has no input. It also shows an empty collection and a wrong index.
 
 ## How to run
 
@@ -15,7 +15,7 @@ cd "$HOME/Desktop/Developer/училище/ООП/generic/03.06"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Task_03_06.csproj` - project file (.NET 8, console app)
-- `Program.cs` - the interfaces, the classes and the `Main` start point
+- `Task_03_06.csproj` - project settings
+- `Program.cs` - interfaces, classes and `Main`

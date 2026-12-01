@@ -1,15 +1,15 @@
 # VirtualMethodsHomework
 
-OOP homework: virtual methods and inheritance (27.10.2026). C# console app (.NET 8).
+OOP homework about virtual methods and inheritance (27.10.2026). Small C# program.
 
 ## How to run
 
 ```bash
-cd "VirtualMethodsHomework"
+cd "$HOME/Desktop/Developer/училище/ООП/virtual methoods inheritance - 27.10.2026/homework/VirtualMethodsHomework"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Program.cs` - start point (`Main`)
-- `VirtualMethodsHomework.csproj` - project file (.NET 8, console app)
+- `Program.cs` - classes and `Main`
+- `VirtualMethodsHomework.csproj` - project settings

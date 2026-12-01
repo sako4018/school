@@ -1,10 +1,10 @@
 # Task_02_09
 
-C# console app (.NET 8) for task 02.09 "ParkingMachine": inheritance (OOP).
+Small C# program for task 02.09 "ParkingMachine" (inheritance).
 
 ## Task
 
-`ParkingEntry` (number, minutes, price), `ParkingMachine` with a list, `Count` and an indexer, and the child classes `ParkingMachineForCar` (3.00 lv./hour) and `ParkingMachineForBus` (6.00 lv./hour). The number is from 1000 to 4999, the stay is from 30 to 180 minutes, and a wrong index throws `ArgumentOutOfRangeException`. In `Main` three random entries are made in each machine. The task is in Classroom, "Задачки закачки".
+`ParkingEntry` has number, minutes and price. `ParkingMachine` has a list, `Count` and an indexer. The child classes are `ParkingMachineForCar` (3.00 lv. for 1 hour) and `ParkingMachineForBus` (6.00 lv. for 1 hour). The number is from 1000 to 4999. The time is from 30 to 180 minutes. A wrong index gives `ArgumentOutOfRangeException`. In `Main` we make three random entries in each machine. The task is in Classroom, "Задачки закачки".
 
 ## How to run
 
@@ -13,7 +13,7 @@ cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Task_02_09.csproj` - project file (.NET 8, console app)
-- `Program.cs` - the classes and the start point `Main`
+- `Task_02_09.csproj` - project settings
+- `Program.cs` - classes and `Main`

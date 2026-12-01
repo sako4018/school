@@ -180,8 +180,22 @@ class Program
         Athlete top = team.GetTopAthlete();
         Console.WriteLine("Top athlete: " + top.Name);
 
-        Console.WriteLine("Find Elena: " + (team.FindAthlete("Elena") != null ? "found" : "none"));
+        if (team.FindAthlete("Elena") != null)
+        {
+            Console.WriteLine("Find Elena: found");
+        }
+        else
+        {
+            Console.WriteLine("Find Elena: none");
+        }
         team.RemoveAthlete("Elena");
-        Console.WriteLine("Find Elena after remove: " + (team.FindAthlete("Elena") != null ? "found" : "none"));
+        if (team.FindAthlete("Elena") != null)
+        {
+            Console.WriteLine("Find Elena after remove: found");
+        }
+        else
+        {
+            Console.WriteLine("Find Elena after remove: none");
+        }
     }
 }

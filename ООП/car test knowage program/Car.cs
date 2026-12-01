@@ -12,7 +12,7 @@ public class Car
     {
         if(year < 1800 || year > DateTime.Now.Year)
         {
-            throw new ArgumentException("Year must be greater than 1800 && less than the current year.");
+            throw new ArgumentException("Year must be after 1800 and not in the future.");
         }
         else
         {

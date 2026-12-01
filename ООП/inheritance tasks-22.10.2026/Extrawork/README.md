@@ -1,15 +1,15 @@
 # Extrawork
 
-C# console app (.NET 8) for the extra work of the inheritance tasks (OOP, 22.10.2026).
+Small C# program for the extra work of the inheritance tasks (22.10.2026).
 
 ## How to run
 
 ```bash
-cd Extrawork
+cd "$HOME/Desktop/Developer/училище/ООП/inheritance tasks-22.10.2026/Extrawork"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Extrawork.csproj` - project file (net8.0)
-- `Program.cs` - start point (`Main`)
+- `Extrawork.csproj` - project settings
+- `Program.cs` - classes and `Main`

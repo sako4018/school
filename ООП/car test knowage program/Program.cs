@@ -17,14 +17,14 @@ class Program
         }
         if (players.Count == 0)
         {
-            Console.WriteLine("No players available to calculate average points.");
+            Console.WriteLine("No players.");
         }
         else
         {
             double averagePoints = totalPoints / players.Count;
             Console.WriteLine($"Average Points: {averagePoints}");
         }
-        Console.WriteLine("Enter a player's name to search: ");
+        Console.WriteLine("Enter player name: ");
         string searchName = Console.ReadLine();
         foreach(Player player in players)
         {

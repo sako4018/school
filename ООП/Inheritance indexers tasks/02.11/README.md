@@ -1,10 +1,10 @@
 # Task_02_11
 
-C# console app (.NET 8) for task 02.11 "Library": inheritance (OOP).
+Small C# program for task 02.11 "Library" (inheritance).
 
 ## Task
 
-`Book` with the child classes `Book_Romance`, `Book_Crime`, `Book_Science`, static list `AvailableBooks` and `Reader` with `StudentReader` and `RegularReader`. Taking a book that is already taken returns `false`, and the reader messages are printed only after a successful take. The task is in Classroom, "Задачки закачки".
+`Book` with child classes `Book_Romance`, `Book_Crime` and `Book_Science`. There is a static list `AvailableBooks`. `Reader` has child classes `StudentReader` and `RegularReader`. If a book is already taken, the method gives `false`. The reader messages show only after a good take. The task is in Classroom, "Задачки закачки".
 
 ## How to run
 
@@ -13,7 +13,7 @@ cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Task_02_11.csproj` - project file (.NET 8, console app)
-- `Program.cs` - the classes and the start point `Main`
+- `Task_02_11.csproj` - project settings
+- `Program.cs` - classes and `Main`

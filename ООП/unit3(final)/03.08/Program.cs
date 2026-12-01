@@ -171,14 +171,16 @@ namespace Task_03_08
 
                 Console.Write(person.Name + "; " + person.Age + " years; " + person.Role);
 
-                if (person is IEmployee employee)
+                if (person is IEmployee)
                 {
+                    IEmployee employee = (IEmployee)person;
                     Console.Write("; ID " + employee.ID + "; " + employee.Salary + " lv.; " + employee.Experience);
                     employees++;
                 }
 
-                if (person is Student student)
+                if (person is Student)
                 {
+                    Student student = (Student)person;
                     Console.Write("; Grade " + student.Grade.ToString("F2") + "; no experience");
                     students++;
                 }

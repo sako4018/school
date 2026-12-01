@@ -12,7 +12,7 @@ public class Player
     {
         if (string.IsNullOrEmpty(name))
         {
-            Console.WriteLine("Name cannot be null or empty.");
+            Console.WriteLine("Name can not be empty.");
         }
         else
         {

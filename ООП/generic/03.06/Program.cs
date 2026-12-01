@@ -45,7 +45,7 @@ namespace Task_03_06
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Number of legs cannot be negative.");
+                    throw new ArgumentException("Legs can not be negative.");
                 }
                 numberOfLegs = value;
             }
@@ -86,7 +86,7 @@ namespace Task_03_06
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Number of legs cannot be negative.");
+                    throw new ArgumentException("Legs can not be negative.");
                 }
                 numberOfLegs = value;
             }
@@ -127,7 +127,7 @@ namespace Task_03_06
             {
                 if (index < 0 || index >= items.Count)
                 {
-                    throw new IndexOutOfRangeException("Invalid index: " + index);
+                    throw new IndexOutOfRangeException("Wrong index: " + index);
                 }
                 return items[index];
             }
@@ -170,8 +170,9 @@ namespace Task_03_06
                     Console.WriteLine("  Class: Cow");
                 }
 
-                if (animal is IMammal mammal)
+                if (animal is IMammal)
                 {
+                    IMammal mammal = (IMammal)animal;
                     Console.WriteLine("  Mammal, IsBabyMammal: " + mammal.IsBabyMammal);
                 }
                 else
@@ -179,8 +180,9 @@ namespace Task_03_06
                     Console.WriteLine("  Not a mammal");
                 }
 
-                if (animal is Animal_food food)
+                if (animal is Animal_food)
                 {
+                    Animal_food food = (Animal_food)animal;
                     Console.WriteLine("  Herbivore: " + food.IsHerbivore + ", carnivore: " + food.IsCarnivore);
                 }
 

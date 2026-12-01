@@ -42,7 +42,7 @@ namespace Task_02_09
             {
                 if (index < 0 || index >= entries.Count)
                 {
-                    throw new ArgumentOutOfRangeException("index", "Index is out of range.");
+                    throw new ArgumentOutOfRangeException("index", "Wrong index.");
                 }
                 return entries[index];
             }

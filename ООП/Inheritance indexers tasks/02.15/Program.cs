@@ -49,7 +49,15 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string vegan = isVegan ? "vegan" : "not vegan";
+            string vegan;
+            if (isVegan)
+            {
+                vegan = "vegan";
+            }
+            else
+            {
+                vegan = "not vegan";
+            }
             return $"{base.GetInfo()}, {vegan}";
         }
     }
@@ -74,7 +82,15 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string sugar = hasSugar ? "with sugar" : "no sugar";
+            string sugar;
+            if (hasSugar)
+            {
+                sugar = "with sugar";
+            }
+            else
+            {
+                sugar = "no sugar";
+            }
             return $"{base.GetInfo()}, {sugar}";
         }
     }
@@ -99,7 +115,15 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string alcohol = isAlcoholic ? "alcohol" : "no alcohol";
+            string alcohol;
+            if (isAlcoholic)
+            {
+                alcohol = "alcohol";
+            }
+            else
+            {
+                alcohol = "no alcohol";
+            }
             return $"{base.GetInfo()}, {alcohol}";
         }
     }
@@ -153,7 +177,7 @@ namespace Task_02_15
             string customer = Console.ReadLine();
             while (string.IsNullOrWhiteSpace(customer))
             {
-                Console.Write("Name cannot be empty. Name: ");
+                Console.Write("Name can not be empty. Name: ");
                 customer = Console.ReadLine();
             }
             order.CustomerName = customer.Trim();

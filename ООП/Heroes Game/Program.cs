@@ -124,7 +124,9 @@ namespace HeroesGame
                     Console.WriteLine($"Winner: {attacker.Name}");
                     return attacker;
                 }
-                (attacker, defender) = (defender, attacker);
+                Hero temp = attacker;
+                attacker = defender;
+                defender = temp;
             }
             return null;
         }
@@ -184,7 +186,7 @@ namespace HeroesGame
             }
             else
             {
-                System.Console.WriteLine($"{Name} don't use magical item");
+                System.Console.WriteLine($"{Name} does not use a magical item");
             }
         }
     }

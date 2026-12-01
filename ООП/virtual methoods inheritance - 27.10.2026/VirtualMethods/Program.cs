@@ -20,7 +20,7 @@ namespace VirtualMethods
         public override void Speak()
         {
             base.Speak();
-            System.Console.WriteLine("Miau Miau");
+            System.Console.WriteLine("Meow meow");
         }
         public Cat():base()
         {
@@ -34,7 +34,7 @@ namespace VirtualMethods
         public override void Speak()
         {
             base.Speak();
-            System.Console.WriteLine("Bau Bau");
+            System.Console.WriteLine("Woof woof");
         }
         public Dog():base()
         {

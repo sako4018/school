@@ -1,6 +1,6 @@
 # ChildClasses
 
-Console app in C# (.NET 8) for OOP.
+Small C# program about child classes. `Teacher` and `Student` come from `Person`.
 
 ## How to run
 
@@ -8,7 +8,7 @@ Console app in C# (.NET 8) for OOP.
 dotnet run
 ```
 
-## Structure
+## Files
 
 - `ChildClasses.csproj` - project settings
-- `Program.cs` - start point (`Main`)
+- `Program.cs` - classes and `Main`

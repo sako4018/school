@@ -19,11 +19,11 @@ namespace Fragrance
         {
             if (string.IsNullOrWhiteSpace(brand) || string.IsNullOrWhiteSpace(name))
             {
-                throw new ArgumentException("Brand and name cannot be empty.");
+                throw new ArgumentException("Brand and name can not be empty.");
             }
             if (price < 0 || double.IsNaN(price) || double.IsInfinity(price))
             {
-                throw new ArgumentException("Price must be a number and not negative.");
+                throw new ArgumentException("Price can not be negative.");
             }
             Brand = brand;
             Name = name;
@@ -51,7 +51,7 @@ namespace Fragrance
             {
                 if (value < 0 || value > 100)
                 {
-                    throw new ArgumentException("OilPercentage must be from 0 to 100.");
+                    throw new ArgumentException("Oil percentage must be from 0 to 100.");
                 }
                 oilPercentage = value;
             }
@@ -62,7 +62,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 24)
             {
-                throw new ArgumentException("Longevity must be from 1 to 24 hours.");
+                throw new ArgumentException("Time must be from 1 to 24 hours.");
             }
             OilPercentage = oilPercentage;
             this.aroma = aroma;
@@ -107,7 +107,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 24)
             {
-                throw new ArgumentException("Longevity must be from 1 to 24 hours.");
+                throw new ArgumentException("Time must be from 1 to 24 hours.");
             }
             IsLimitedEdition = isLimitedEdition;
             this.aroma = aroma;
@@ -144,7 +144,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 3)
             {
-                throw new ArgumentException("Tester longevity must be from 1 to 3 hours.");
+                throw new ArgumentException("Tester time must be from 1 to 3 hours.");
             }
             Id = Guid.NewGuid();
             Notes = notes;
@@ -183,13 +183,15 @@ namespace Fragrance
             {
                 Console.WriteLine(fragrance.GetAroma());
                 Console.WriteLine(fragrance.GetLongevity());
-                if (fragrance is Perfume perfume)
+                if (fragrance is Perfume)
                 {
+                    Perfume perfume = (Perfume)fragrance;
                     perfume.PrintInfo();
                     Console.WriteLine(perfume.GetCategory());
                 }
-                if (fragrance is PerfumeTester tester)
+                if (fragrance is PerfumeTester)
                 {
+                    PerfumeTester tester = (PerfumeTester)fragrance;
                     tester.PrintTesterInfo();
                 }
                 Console.WriteLine();
@@ -235,8 +237,9 @@ namespace Fragrance
             int parfumCount = 0;
             for (int i = 0; i < fragrances.Count; i++)
             {
-                if (fragrances[i] is EauDeParfum edp)
+                if (fragrances[i] is EauDeParfum)
                 {
+                    EauDeParfum edp = (EauDeParfum)fragrances[i];
                     sum = sum + edp.Price;
                     parfumCount++;
                 }
@@ -255,9 +258,13 @@ namespace Fragrance
             int maxOil = -1;
             for (int i = 0; i < fragrances.Count; i++)
             {
-                if (fragrances[i] is EauDeParfum edp && edp.OilPercentage > maxOil)
+                if (fragrances[i] is EauDeParfum)
                 {
-                    maxOil = edp.OilPercentage;
+                    EauDeParfum edp = (EauDeParfum)fragrances[i];
+                    if (edp.OilPercentage > maxOil)
+                    {
+                        maxOil = edp.OilPercentage;
+                    }
                 }
             }
             Console.WriteLine("=== Highest OilPercentage ===");
@@ -269,9 +276,13 @@ namespace Fragrance
             {
                 for (int i = 0; i < fragrances.Count; i++)
                 {
-                    if (fragrances[i] is EauDeParfum edp && edp.OilPercentage == maxOil)
+                    if (fragrances[i] is EauDeParfum)
                     {
-                        Console.WriteLine(edp.Brand + " " + edp.Name + " - " + maxOil + "%");
+                        EauDeParfum edp = (EauDeParfum)fragrances[i];
+                        if (edp.OilPercentage == maxOil)
+                        {
+                            Console.WriteLine(edp.Brand + " " + edp.Name + " - " + maxOil + "%");
+                        }
                     }
                 }
             }

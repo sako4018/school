@@ -1,10 +1,10 @@
 # Task_02_12
 
-C# console app (.NET 8) for task 02.12 "Theatre": inheritance (OOP).
+Small C# program for task 02.12 "Theatre" (inheritance).
 
 ## Task
 
-`Ticket` and `Discount_ticket` with 50% discount for age under 20 or over 60. The program asks for a performance and ticket type (`regular` or `discount`), for discount it asks for name and age, and it stops with `exit`. The task is in Classroom, "Задачки закачки".
+Classes `Ticket` and `Discount_ticket`. The discount is 50% for age under 20 or over 60. The program asks for the performance and the ticket type (`regular` or `discount`). For a discount ticket it asks for name and age. It stops when you type `exit`. The task is in Classroom, "Задачки закачки".
 
 ## How to run
 
@@ -13,7 +13,7 @@ cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Task_02_12.csproj` - project file (.NET 8, console app)
-- `Program.cs` - the classes and the start point `Main`
+- `Task_02_12.csproj` - project settings
+- `Program.cs` - classes and `Main`

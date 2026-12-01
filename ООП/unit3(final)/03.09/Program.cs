@@ -18,7 +18,7 @@ namespace Task_03_09
         {
             if (double.IsNaN(money) || double.IsInfinity(money) || money < 0)
             {
-                throw new ArgumentException("Start balance must be finite and not negative.");
+                throw new ArgumentException("Start balance can not be negative.");
             }
             this.name = name;
             this.money = money;
@@ -28,7 +28,7 @@ namespace Task_03_09
         {
             if (double.IsNaN(amount) || double.IsInfinity(amount) || amount <= 0)
             {
-                Console.WriteLine(name + ": invalid amount " + amount);
+                Console.WriteLine(name + ": wrong amount " + amount);
                 return false;
             }
             return true;
@@ -111,7 +111,7 @@ namespace Task_03_09
             Console.WriteLine(clients[0]);
             Console.WriteLine();
 
-            Console.WriteLine("Invalid operations:");
+            Console.WriteLine("Wrong operations:");
             clients[0].withdraw(200);
             clients[0].deposit(0);
             clients[0].withdraw(-10);

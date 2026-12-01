@@ -1,10 +1,10 @@
 # Task_03_04
 
-Console app in C# (.NET 8) for task 03.04 "Animal farm": generic types (OOP).
+Small C# program for task 03.04 "Animal farm" (generics).
 
 ## Task
 
-Abstract class `Animal` with `Count`, `Name` and `FoodGrams`, child classes `Bird`, `Cow`, `Rabbit` and collection `Animal_Farms<T> where T : Animal`. The program reads the number of birds, cows and rabbits (with `int.TryParse`, it does not accept negative or not number values) and shows the daily food for each type and the total in grams. The task is in Classroom, "Generics tasks".
+Abstract class `Animal` with `Count`, `Name` and `FoodGrams`. Child classes are `Bird`, `Cow` and `Rabbit`. The collection is `Animal_Farms<T> where T : Animal`. The program asks for the number of birds, cows and rabbits. It does not take negative numbers or letters. Then it shows the food for each animal and the total in grams. The task is in Classroom, "Generics tasks".
 
 ## How to run
 
@@ -15,7 +15,7 @@ dotnet run
 
 Example: input `2`, `3`, `4` gives `Bird: 907 g`, `Cow: 6000 g`, `Rabbit: 400 g`, `Total: 7307 g`.
 
-## Structure
+## Files
 
-- `Task_03_04.csproj` - project file (.NET 8, console app)
-- `Program.cs` - the classes and the `Main` start point
+- `Task_03_04.csproj` - project settings
+- `Program.cs` - classes and `Main`

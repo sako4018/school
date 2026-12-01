@@ -1,15 +1,15 @@
 # Animals
 
-C# console app (.NET 8) for the inheritance tasks (OOP, 22.10.2026).
+Small C# program for the inheritance tasks (22.10.2026).
 
 ## How to run
 
 ```bash
-cd "Animals"
+cd "$HOME/Desktop/Developer/училище/ООП/inheritance tasks-22.10.2026/Animals"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `Animals.csproj` - project file (.NET 8, console app)
-- `Program.cs` - start point with the `Main` method
+- `Animals.csproj` - project settings
+- `Program.cs` - classes and `Main`

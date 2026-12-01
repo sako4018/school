@@ -177,9 +177,23 @@ class Program
         Console.WriteLine("Add student with used number: " + added);
 
         Student found = uni.FindStudent("2234567890");
-        Console.WriteLine("Found: " + (found != null ? found.Name : "none"));
+        if (found != null)
+        {
+            Console.WriteLine("Found: " + found.Name);
+        }
+        else
+        {
+            Console.WriteLine("Found: none");
+        }
         Student missing = uni.FindStudent("9999999999");
-        Console.WriteLine("Missing: " + (missing != null ? missing.Name : "none"));
+        if (missing != null)
+        {
+            Console.WriteLine("Missing: " + missing.Name);
+        }
+        else
+        {
+            Console.WriteLine("Missing: none");
+        }
 
         Console.WriteLine("Average grade: " + uni.GetAverageGrade().ToString("F2"));
 

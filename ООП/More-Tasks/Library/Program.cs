@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Linq.Expressions;
 
 class Book
 {
@@ -36,7 +35,7 @@ class Library
 
     public Book FindBook(string title)
     {
-        foreach (var b in books)
+        foreach (Book b in books)
         {
             if(b.Title == title)
             {
@@ -49,7 +48,7 @@ class Library
     public int GetTotalPages()
     {
         int totalCount = 0;
-        foreach (var b in books)
+        foreach (Book b in books)
         {
             totalCount = b.Pages + totalCount;
         }
@@ -83,11 +82,25 @@ class Program
         lib.AddBook(new Book("Bai Ganyo", "Aleko", 300, 1895));
 
         Book found = lib.FindBook("Pod igoto");
-        Console.WriteLine("Found book: " + (found != null ? found.Title : "none"));
+        if (found != null)
+        {
+            Console.WriteLine("Found book: " + found.Title);
+        }
+        else
+        {
+            Console.WriteLine("Found book: none");
+        }
 
         Console.WriteLine("Total pages: " + lib.GetTotalPages());
 
         Book oldest = lib.GetOldestBook();
-        Console.WriteLine("Oldest book: " + (oldest != null ? oldest.Title : "none"));
+        if (oldest != null)
+        {
+            Console.WriteLine("Oldest book: " + oldest.Title);
+        }
+        else
+        {
+            Console.WriteLine("Oldest book: none");
+        }
     }
 }

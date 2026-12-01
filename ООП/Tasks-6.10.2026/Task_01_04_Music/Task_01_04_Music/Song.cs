@@ -45,7 +45,7 @@ class Logyc
     }
     public string GetArtist(string title)
     {
-        foreach (var s in songs)
+        foreach (Song s in songs)
         {
             if(s.Title == title)
             {
@@ -56,7 +56,7 @@ class Logyc
     }
     public string FindSong(string author)
     {
-        foreach(var s in songs)
+        foreach(Song s in songs)
         {
             if(s.Author == author)
             {

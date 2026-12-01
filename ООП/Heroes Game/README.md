@@ -1,15 +1,15 @@
 # Heroes Game
 
-Console app in C# (.NET 8) for OOP.
+Small C# game with heroes. A `Knight` fights a `Wizard`. A `LowRankKnight` can become a `Knight` after 3 wins.
 
 ## How to run
 
 ```bash
-cd "~/Desktop/Developer/училище/ООП/Heroes Game"
+cd "$HOME/Desktop/Developer/училище/ООП/Heroes Game"
 dotnet run
 ```
 
-## Structure
+## Files
 
-- `HeroesGame.csproj` - project settings (`net8.0`, console app)
-- `Program.cs` - start point (`Main`)
+- `HeroesGame.csproj` - project settings
+- `Program.cs` - classes and `Main`

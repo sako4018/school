@@ -1,21 +1,17 @@
 # VirtualMethods
 
-School project for OOP (27.10.2026): virtual methods and inheritance in C#.
+School project for OOP (27.10.2026) about virtual methods and inheritance in C#.
 
 ## How to run
 
 ```bash
-cd "VirtualMethods"
+cd "$HOME/Desktop/Developer/училище/ООП/virtual methoods inheritance - 27.10.2026/VirtualMethods"
 dotnet run
 ```
 
-Needs .NET 8 SDK.
+You need .NET 8.
 
-## Structure
+## Files
 
-```
-VirtualMethods/
-├── VirtualMethods.csproj   # project settings (net8.0, console app)
-├── Program.cs              # start point (Main)
-└── README.md
-```
+- `VirtualMethods.csproj` - project settings
+- `Program.cs` - classes and `Main`

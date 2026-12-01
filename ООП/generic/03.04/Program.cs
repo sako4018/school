@@ -11,7 +11,7 @@ namespace Task_03_04
         {
             if (count < 0)
             {
-                throw new ArgumentOutOfRangeException("count", "Count cannot be negative.");
+                throw new ArgumentOutOfRangeException("count", "Count can not be negative.");
             }
             Count = count;
         }
@@ -100,7 +100,7 @@ namespace Task_03_04
             int number;
             while (!int.TryParse(Console.ReadLine(), out number) || number < 0)
             {
-                Console.Write("Invalid input. Enter a whole number, not negative: ");
+                Console.Write("Wrong input. Enter a number, 0 or more: ");
             }
             return number;
         }

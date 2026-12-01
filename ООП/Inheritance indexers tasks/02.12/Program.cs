@@ -85,7 +85,7 @@ namespace Task_02_12
                     Console.WriteLine($"- {performance}");
                 }
 
-                Console.Write("Performance? (or type 'exit' to quit): ");
+                Console.Write("Performance? (type 'exit' to stop): ");
                 string performanceName = ReadLine();
                 if (performanceName == "exit")
                 {
@@ -114,7 +114,7 @@ namespace Task_02_12
                     string name = ReadLine();
                     while (name == "")
                     {
-                        Console.Write("Name cannot be empty. Name: ");
+                        Console.Write("Name can not be empty. Name: ");
                         name = ReadLine();
                     }
 
@@ -122,7 +122,7 @@ namespace Task_02_12
                     int age;
                     while (!int.TryParse(ReadLine(), out age) || age < 0)
                     {
-                        Console.Write("Invalid age. Age: ");
+                        Console.Write("Wrong age. Age: ");
                     }
 
                     Ticket ticket = new Discount_ticket(performanceName, price, name, age);
