@@ -60,7 +60,7 @@ class Library
     {
         if(books.Count == 0)
         {
-            
+            return null;
         }
         Book oldest = books[0];
         foreach(Book book in books)
@@ -79,15 +79,15 @@ class Program
     static void Main()
     {
         Library lib = new Library();
-        lib.AddBook(new Book("Под игото", "Иван Вазов", 500, 1894));
-        lib.AddBook(new Book("Бай Ганьо", "Алеко", 300, 1895));
+        lib.AddBook(new Book("Pod igoto", "Ivan Vazov", 500, 1894));
+        lib.AddBook(new Book("Bai Ganyo", "Aleko", 300, 1895));
 
-        Book found = lib.FindBook("Под игото");
-        Console.WriteLine("Намерена книга: " + (found != null ? found.Title : "няма"));
+        Book found = lib.FindBook("Pod igoto");
+        Console.WriteLine("Found book: " + (found != null ? found.Title : "none"));
 
-        Console.WriteLine("Общ брой страници: " + lib.GetTotalPages());
+        Console.WriteLine("Total pages: " + lib.GetTotalPages());
 
         Book oldest = lib.GetOldestBook();
-        Console.WriteLine("Най-стара книга: " + (oldest != null ? oldest.Title : "няма"));
+        Console.WriteLine("Oldest book: " + (oldest != null ? oldest.Title : "none"));
     }
 }
