@@ -23,7 +23,6 @@ namespace Task7_PetClinic
             get { return rooms.Length; }
         }
 
-        // Ред на настаняване: центъра, после наляво, после надясно (3, 2, 4, 1, 5)
         public bool Add(Pet pet)
         {
             int center = rooms.Length / 2;
@@ -51,7 +50,6 @@ namespace Task7_PetClinic
             return false;
         }
 
-        // Изписване: от центъра надясно до края, после от първата стая до центъра (3, 4, 5, 1, 2)
         public bool Release()
         {
             int center = rooms.Length / 2;
@@ -89,7 +87,6 @@ namespace Task7_PetClinic
             return false;
         }
 
-        // roomNumber е номерът на стаята (от 1)
         public string PrintRoom(int roomNumber)
         {
             Pet pet = rooms[roomNumber - 1];

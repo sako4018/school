@@ -45,7 +45,7 @@ namespace Task_03_06
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Броят крака не може да е отрицателен.");
+                    throw new ArgumentException("Number of legs cannot be negative.");
                 }
                 numberOfLegs = value;
             }
@@ -86,7 +86,7 @@ namespace Task_03_06
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Броят крака не може да е отрицателен.");
+                    throw new ArgumentException("Number of legs cannot be negative.");
                 }
                 numberOfLegs = value;
             }
@@ -127,7 +127,7 @@ namespace Task_03_06
             {
                 if (index < 0 || index >= items.Count)
                 {
-                    throw new IndexOutOfRangeException("Невалиден индекс: " + index);
+                    throw new IndexOutOfRangeException("Invalid index: " + index);
                 }
                 return items[index];
             }
@@ -140,7 +140,7 @@ namespace Task_03_06
         {
             Generic_class<IAnimal> animals = new Generic_class<IAnimal>();
 
-            Console.WriteLine("Празна колекция, Count = " + animals.Count);
+            Console.WriteLine("Empty collection, Count = " + animals.Count);
             Console.WriteLine();
 
             animals.Add(new Bird("Eagle", false, true));
@@ -155,33 +155,33 @@ namespace Task_03_06
             {
                 IAnimal animal = animals[i];
 
-                Console.WriteLine("Вид: " + animal.Type_of_animal);
-                Console.WriteLine("  Крака: " + animal.NumberOfLegs);
-                Console.WriteLine("  Опашка: " + animal.HasTail + ", клюн: " + animal.HasBeak
-                    + ", козина: " + animal.HasFur + ", пера: " + animal.HasFeathers
-                    + ", копита: " + animal.HasHooves);
+                Console.WriteLine("Type: " + animal.Type_of_animal);
+                Console.WriteLine("  Legs: " + animal.NumberOfLegs);
+                Console.WriteLine("  Tail: " + animal.HasTail + ", beak: " + animal.HasBeak
+                    + ", fur: " + animal.HasFur + ", feathers: " + animal.HasFeathers
+                    + ", hooves: " + animal.HasHooves);
 
                 if (animal is Bird)
                 {
-                    Console.WriteLine("  Клас: Bird");
+                    Console.WriteLine("  Class: Bird");
                 }
                 if (animal is Cow)
                 {
-                    Console.WriteLine("  Клас: Cow");
+                    Console.WriteLine("  Class: Cow");
                 }
 
                 if (animal is IMammal mammal)
                 {
-                    Console.WriteLine("  Бозайник, IsBabyMammal: " + mammal.IsBabyMammal);
+                    Console.WriteLine("  Mammal, IsBabyMammal: " + mammal.IsBabyMammal);
                 }
                 else
                 {
-                    Console.WriteLine("  Не е бозайник");
+                    Console.WriteLine("  Not a mammal");
                 }
 
                 if (animal is Animal_food food)
                 {
-                    Console.WriteLine("  Тревопасно: " + food.IsHerbivore + ", месоядно: " + food.IsCarnivore);
+                    Console.WriteLine("  Herbivore: " + food.IsHerbivore + ", carnivore: " + food.IsCarnivore);
                 }
 
                 Console.WriteLine();
@@ -193,7 +193,7 @@ namespace Task_03_06
             }
             catch (IndexOutOfRangeException e)
             {
-                Console.WriteLine("Грешка: " + e.Message);
+                Console.WriteLine("Error: " + e.Message);
             }
         }
     }

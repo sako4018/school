@@ -1,21 +1,21 @@
 # Task_03_04
 
-Конзолно приложение на C# (.NET 8) за задача 03.04 „Ферма за животни“: шаблонни типове (ООП).
+Console app in C# (.NET 8) for task 03.04 "Animal farm": generic types (OOP).
 
-## Задание
+## Task
 
-Абстрактен клас `Animal` с `Count`, `Name` и `FoodGrams`, наследници `Bird`, `Cow`, `Rabbit` и колекция `Animal_Farms<T> where T : Animal`. Програмата чете броя птици, крави и зайци (с `int.TryParse`, отхвърля отрицателни и нечислови стойности) и извежда дневната храна за всеки вид и общата сума в грамове. Условието е в Classroom, „Generics tasks“.
+Abstract class `Animal` with `Count`, `Name` and `FoodGrams`, child classes `Bird`, `Cow`, `Rabbit` and collection `Animal_Farms<T> where T : Animal`. The program reads the number of birds, cows and rabbits (with `int.TryParse`, it does not accept negative or not number values) and shows the daily food for each type and the total in grams. The task is in Classroom, "Generics tasks".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/generic/03.04"
 dotnet run
 ```
 
-Пример: вход `2`, `3`, `4` дава `Bird: 907 g`, `Cow: 6000 g`, `Rabbit: 400 g`, `Total: 7307 g`.
+Example: input `2`, `3`, `4` gives `Bird: 907 g`, `Cow: 6000 g`, `Rabbit: 400 g`, `Total: 7307 g`.
 
-## Структура
+## Structure
 
-- `Task_03_04.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – класовете и входната точка `Main`
+- `Task_03_04.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the classes and the `Main` start point

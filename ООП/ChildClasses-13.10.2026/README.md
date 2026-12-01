@@ -1,14 +1,14 @@
 # ChildClasses
 
-Конзолно приложение на C# (.NET 8) по ООП.
+Console app in C# (.NET 8) for OOP.
 
-## Как се пуска
+## How to run
 
 ```
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `ChildClasses.csproj` – настройки на проекта
-- `Program.cs` – входна точка (`Main`)
+- `ChildClasses.csproj` - project settings
+- `Program.cs` - start point (`Main`)

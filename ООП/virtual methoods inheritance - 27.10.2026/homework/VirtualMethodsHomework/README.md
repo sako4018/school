@@ -1,15 +1,15 @@
 # VirtualMethodsHomework
 
-Домашна работа по ООП: виртуални методи и наследяване (27.10.2026). Конзолно приложение на C# (.NET 8).
+OOP homework: virtual methods and inheritance (27.10.2026). C# console app (.NET 8).
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "VirtualMethodsHomework"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Program.cs` – входна точка (`Main`)
-- `VirtualMethodsHomework.csproj` – файл на проекта (.NET 8, конзолно приложение)
+- `Program.cs` - start point (`Main`)
+- `VirtualMethodsHomework.csproj` - project file (.NET 8, console app)

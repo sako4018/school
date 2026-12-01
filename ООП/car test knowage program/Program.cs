@@ -4,17 +4,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        /*
-        Car car = new Car();
-        //
-        Console.WriteLine("Enter car model: ");
-        string model = Console.ReadLine();
-        Console.WriteLine("Enter car year: ");
-        int year = Convert.ToInt32(Console.ReadLine());
-
-        car = new Car(year, model);
-        Console.WriteLine(car.YearsOld());
-        */
         List<Player> players = new List<Player>();
         double totalPoints = 0;
         players.Add(new Player("John", 10));

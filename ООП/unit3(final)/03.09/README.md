@@ -1,21 +1,21 @@
 # Task_03_09
 
-Конзолно приложение на C# (.NET 8) за задача 03.09 „Банка“ от unit 3: шаблонни типове (ООП).
+C# console app (.NET 8) for task 03.09 "Bank" from unit 3: generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейс `Bank_Account`, клас `Person` с депозит и теглене и колекция `Generic<T>` за клиентите.
+Interface `Bank_Account`, class `Person` with deposit and withdraw and collection `Generic<T>` for the clients.
 
-Програмата създава клиенти в колекцията `Generic<Person>`, прави внасяне и теглене и извежда балансите. Невалидни суми и недостатъчна наличност не променят баланса. Условието е в Classroom, „final tasks(unit 3)“.
+The program makes clients in `Generic<Person>`, does deposit and withdraw and prints the balances. Wrong amounts and not enough money do not change the balance. The full task is in Classroom, "final tasks(unit 3)".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.09"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_09.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Task_03_09.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

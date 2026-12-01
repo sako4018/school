@@ -1,19 +1,19 @@
 # Task_02_10
 
-Конзолно приложение на C# (.NET 8) за задача 02.10 „Магазин за авточасти“: наследяване (ООП).
+C# console app (.NET 8) for task 02.10 "Car parts shop": inheritance (OOP).
 
-## Задание
+## Task
 
-`Manufacturer`, `Car` (с референция към производителя), `Part` (с референция към автомобила) и наследниците `EnginePart`, `ChassisPart`, `BodyPart`. Програмата търси по производител (Renault) и по категория (Engine). Без съвпадение извежда „Няма намерени части“. Условието е в Classroom, „Задачки закачки“.
+`Manufacturer`, `Car` (with reference to the manufacturer), `Part` (with reference to the car) and the child classes `EnginePart`, `ChassisPart`, `BodyPart`. The program searches by manufacturer (Renault) and by category (Engine). If nothing is found it prints "No parts found". The task is in Classroom, "Задачки закачки".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.10"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_02_10.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – класовете и входната точка `Main`
+- `Task_02_10.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the classes and the start point `Main`

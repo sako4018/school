@@ -15,13 +15,11 @@ namespace Task6_Frog
 
         public IEnumerator<int> GetEnumerator()
         {
-            // Първо четните индекси във възходящ ред
             for (int i = 0; i < stones.Count; i += 2)
             {
                 yield return stones[i];
             }
 
-            // После нечетните индекси в низходящ ред
             int lastOdd = stones.Count - 1;
             if (lastOdd % 2 == 0)
             {

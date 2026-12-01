@@ -31,14 +31,14 @@ namespace Task_02_11
 
         public static void PrintAvailableBooks()
         {
-            Console.WriteLine("Налични книги:");
+            Console.WriteLine("Available books:");
             foreach (Book book in AvailableBooks)
             {
                 Console.WriteLine($"  {book.ID}, {book.Title}, {book.Genre}");
             }
             if (AvailableBooks.Count == 0)
             {
-                Console.WriteLine("  Няма книги");
+                Console.WriteLine("  No books");
             }
         }
 
@@ -66,7 +66,7 @@ namespace Task_02_11
             bool success = base.AddToCollection();
             if (success)
             {
-                Console.WriteLine($"Добавена романтична книга: {Title}");
+                Console.WriteLine($"Added romance book: {Title}");
             }
             return success;
         }
@@ -83,7 +83,7 @@ namespace Task_02_11
             bool success = base.AddToCollection();
             if (success)
             {
-                Console.WriteLine($"Добавена криминална книга: {Title}");
+                Console.WriteLine($"Added crime book: {Title}");
             }
             return success;
         }
@@ -100,7 +100,7 @@ namespace Task_02_11
             bool success = base.AddToCollection();
             if (success)
             {
-                Console.WriteLine($"Добавена научна книга: {Title}");
+                Console.WriteLine($"Added science book: {Title}");
             }
             return success;
         }
@@ -122,12 +122,12 @@ namespace Task_02_11
         {
             if (!Book.AvailableBooks.Contains(book))
             {
-                Console.WriteLine("Книгата не е налична");
+                Console.WriteLine("The book is not available");
                 return false;
             }
             Book.AvailableBooks.Remove(book);
             Books.Add(book);
-            Console.WriteLine($"{Name} взе {book.Title}");
+            Console.WriteLine($"{Name} took {book.Title}");
             return true;
         }
     }
@@ -146,7 +146,7 @@ namespace Task_02_11
                 Console.WriteLine($"{Name} is studying hard!");
                 if (book.Genre == "science")
                 {
-                    Console.WriteLine($"{Name} се интересува от наука");
+                    Console.WriteLine($"{Name} likes science");
                 }
             }
             return success;
@@ -167,7 +167,7 @@ namespace Task_02_11
                 Console.WriteLine($"{Name} is reading for fun!");
                 if (book.Genre == "crime")
                 {
-                    Console.WriteLine($"{Name} се интересува от криминални книги");
+                    Console.WriteLine($"{Name} likes crime books");
                 }
             }
             return success;
@@ -193,22 +193,22 @@ namespace Task_02_11
 
             student.TakeBook(science);
             Book.PrintAvailableBooks();
-            Console.WriteLine($"Книги на {student.Name}: {student.Books.Count}, Id {student.Books[0].ID}");
+            Console.WriteLine($"Books of {student.Name}: {student.Books.Count}, Id {student.Books[0].ID}");
             Console.WriteLine();
 
             regular.TakeBook(crime);
             Book.PrintAvailableBooks();
             Console.WriteLine();
 
-            Console.WriteLine("Повторен опит за книга 2:");
+            Console.WriteLine("Try again for book 2:");
             bool again = regular.TakeBook(science);
-            Console.WriteLine($"Резултат: {again}");
+            Console.WriteLine($"Result: {again}");
             Console.WriteLine();
 
-            Console.WriteLine("Втори екземпляр със същото заглавие:");
+            Console.WriteLine("Second copy with same title:");
             Book secondCopy = new Book_Science("A Brief History of Time");
             secondCopy.AddToCollection();
-            Console.WriteLine($"Повторно добавяне на същия екземпляр: {secondCopy.AddToCollection()}");
+            Console.WriteLine($"Adding the same copy again: {secondCopy.AddToCollection()}");
             Book.PrintAvailableBooks();
         }
     }

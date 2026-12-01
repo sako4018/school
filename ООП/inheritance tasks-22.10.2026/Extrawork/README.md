@@ -1,15 +1,15 @@
 # Extrawork
 
-Конзолно приложение на C# (.NET 8) за допълнителната работа към задачите за наследяване (ООП, 22.10.2026).
+C# console app (.NET 8) for the extra work of the inheritance tasks (OOP, 22.10.2026).
 
-## Как се пуска
+## How to run
 
 ```bash
 cd Extrawork
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Extrawork.csproj` – файл на проекта (net8.0)
-- `Program.cs` – входна точка (`Main`)
+- `Extrawork.csproj` - project file (net8.0)
+- `Program.cs` - start point (`Main`)

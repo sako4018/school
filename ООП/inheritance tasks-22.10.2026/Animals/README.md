@@ -1,15 +1,15 @@
 # Animals
 
-Конзолно приложение на C# (.NET 8) за задачите по наследяване (ООП, 22.10.2026).
+C# console app (.NET 8) for the inheritance tasks (OOP, 22.10.2026).
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "Animals"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Animals.csproj` – файлът на проекта (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Animals.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

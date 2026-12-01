@@ -7,7 +7,6 @@ namespace Task3_ListyIterator
     {
         static void Main(string[] args)
         {
-            // Първият ред е винаги Create {елементи}
             string[] parts = Console.ReadLine().Split(' ', StringSplitOptions.RemoveEmptyEntries);
             List<string> elements = new List<string>();
             for (int i = 1; i < parts.Length; i++)

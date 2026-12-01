@@ -19,11 +19,11 @@ namespace Fragrance
         {
             if (string.IsNullOrWhiteSpace(brand) || string.IsNullOrWhiteSpace(name))
             {
-                throw new ArgumentException("Марката и името не могат да са празни.");
+                throw new ArgumentException("Brand and name cannot be empty.");
             }
             if (price < 0 || double.IsNaN(price) || double.IsInfinity(price))
             {
-                throw new ArgumentException("Цената трябва да е краен неотрицателен брой.");
+                throw new ArgumentException("Price must be a number and not negative.");
             }
             Brand = brand;
             Name = name;
@@ -51,7 +51,7 @@ namespace Fragrance
             {
                 if (value < 0 || value > 100)
                 {
-                    throw new ArgumentException("OilPercentage трябва да е от 0 до 100.");
+                    throw new ArgumentException("OilPercentage must be from 0 to 100.");
                 }
                 oilPercentage = value;
             }
@@ -62,7 +62,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 24)
             {
-                throw new ArgumentException("Трайността трябва да е от 1 до 24 часа.");
+                throw new ArgumentException("Longevity must be from 1 to 24 hours.");
             }
             OilPercentage = oilPercentage;
             this.aroma = aroma;
@@ -73,15 +73,15 @@ namespace Fragrance
         {
             if (OilPercentage < 15)
             {
-                return "Лек";
+                return "Light";
             }
             else if (OilPercentage <= 20)
             {
-                return "Среден";
+                return "Medium";
             }
             else
             {
-                return "Интензивен";
+                return "Intense";
             }
         }
 
@@ -107,7 +107,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 24)
             {
-                throw new ArgumentException("Трайността трябва да е от 1 до 24 часа.");
+                throw new ArgumentException("Longevity must be from 1 to 24 hours.");
             }
             IsLimitedEdition = isLimitedEdition;
             this.aroma = aroma;
@@ -118,9 +118,9 @@ namespace Fragrance
         {
             if (IsLimitedEdition)
             {
-                return "Лимитирана серия";
+                return "Limited edition";
             }
-            return "Стандартен";
+            return "Standard";
         }
 
         public string GetAroma()
@@ -144,7 +144,7 @@ namespace Fragrance
         {
             if (longevity < 1 || longevity > 3)
             {
-                throw new ArgumentException("Трайността на тестера трябва да е от 1 до 3 часа.");
+                throw new ArgumentException("Tester longevity must be from 1 to 3 hours.");
             }
             Id = Guid.NewGuid();
             Notes = notes;
@@ -172,13 +172,13 @@ namespace Fragrance
         static void Main(string[] args)
         {
             List<IFragrance> fragrances = new List<IFragrance>();
-            fragrances.Add(new EauDeParfum("Dior", "Sauvage", 180.00, 22, "Бергамот и амбър", 12));
-            fragrances.Add(new EauDeParfum("Chanel", "Bleu", 150.50, 15, "Цитруси и дървесни нотки", 9));
-            fragrances.Add(new EauDeToilette("Versace", "Eros", 95.00, false, "Мента и ванилия", 8));
-            fragrances.Add(new EauDeToilette("Hugo Boss", "Bottled", 80.00, true, "Ябълка и канела", 10));
-            fragrances.Add(new PerfumeTester("Свежи цитруси", 2));
+            fragrances.Add(new EauDeParfum("Dior", "Sauvage", 180.00, 22, "Bergamot and amber", 12));
+            fragrances.Add(new EauDeParfum("Chanel", "Bleu", 150.50, 15, "Citrus and wood notes", 9));
+            fragrances.Add(new EauDeToilette("Versace", "Eros", 95.00, false, "Mint and vanilla", 8));
+            fragrances.Add(new EauDeToilette("Hugo Boss", "Bottled", 80.00, true, "Apple and cinnamon", 10));
+            fragrances.Add(new PerfumeTester("Fresh citrus", 2));
 
-            Console.WriteLine("=== Всички аромати ===");
+            Console.WriteLine("=== All fragrances ===");
             foreach (IFragrance fragrance in fragrances)
             {
                 Console.WriteLine(fragrance.GetAroma());
@@ -208,26 +208,26 @@ namespace Fragrance
                     }
                 }
             }
-            Console.WriteLine("=== Сортирани по трайност ===");
+            Console.WriteLine("=== Sorted by longevity ===");
             for (int i = 0; i < sorted.Count; i++)
             {
-                Console.WriteLine(sorted[i].GetLongevity() + " ч. - " + sorted[i].GetAroma());
+                Console.WriteLine(sorted[i].GetLongevity() + " h - " + sorted[i].GetAroma());
             }
             Console.WriteLine();
 
-            Console.WriteLine("=== Трайност над 10 часа ===");
+            Console.WriteLine("=== Longevity over 10 hours ===");
             int longCount = 0;
             for (int i = 0; i < fragrances.Count; i++)
             {
                 if (fragrances[i].GetLongevity() > 10)
                 {
-                    Console.WriteLine(fragrances[i].GetLongevity() + " ч. - " + fragrances[i].GetAroma());
+                    Console.WriteLine(fragrances[i].GetLongevity() + " h - " + fragrances[i].GetAroma());
                     longCount++;
                 }
             }
             if (longCount == 0)
             {
-                Console.WriteLine("Няма данни");
+                Console.WriteLine("No data");
             }
             Console.WriteLine();
 
@@ -241,10 +241,10 @@ namespace Fragrance
                     parfumCount++;
                 }
             }
-            Console.WriteLine("=== Средна цена на EauDeParfum ===");
+            Console.WriteLine("=== Average price of EauDeParfum ===");
             if (parfumCount == 0)
             {
-                Console.WriteLine("Няма данни");
+                Console.WriteLine("No data");
             }
             else
             {
@@ -260,10 +260,10 @@ namespace Fragrance
                     maxOil = edp.OilPercentage;
                 }
             }
-            Console.WriteLine("=== Най-висок OilPercentage ===");
+            Console.WriteLine("=== Highest OilPercentage ===");
             if (maxOil == -1)
             {
-                Console.WriteLine("Няма данни");
+                Console.WriteLine("No data");
             }
             else
             {
@@ -277,11 +277,11 @@ namespace Fragrance
             }
             Console.WriteLine();
 
-            Console.WriteLine("=== Самопроверка на категориите ===");
+            Console.WriteLine("=== Category check ===");
             int[] percents = { 14, 15, 20, 21 };
             for (int i = 0; i < percents.Length; i++)
             {
-                EauDeParfum test = new EauDeParfum("Test", "Test", 1, percents[i], "тест", 5);
+                EauDeParfum test = new EauDeParfum("Test", "Test", 1, percents[i], "test", 5);
                 Console.WriteLine(percents[i] + "% -> " + test.GetCategory());
             }
         }

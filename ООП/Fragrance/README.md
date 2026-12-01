@@ -1,32 +1,32 @@
 # Fragrance
 
-Конзолно приложение на C# (.NET 8) за задача 03.02 „Fragrance“: шаблонни типове (ООП).
+Console app in C# (.NET 8) for task 03.02 "Fragrance": generic types (OOP).
 
-## Задание
+## Task
 
-- Интерфейс `IFragrance` с `GetAroma()` и `GetLongevity()` (1 до 24 часа).
-- Абстрактен клас `Perfume` с `Brand`, `Name`, `Price`, `PrintInfo()` и абстрактен `GetCategory()`. Не допуска празни марка/име и отрицателна или некрайна цена.
-- `EauDeParfum` с `OilPercentage` от 0 до 100: „Лек“ под 15, „Среден“ от 15 до 20, „Интензивен“ над 20.
-- `EauDeToilette` с `IsLimitedEdition`: „Лимитирана серия“ или „Стандартен“.
-- `PerfumeTester` реализира `IFragrance`, но не наследява `Perfume`. Има `Guid Id`, `Notes` и трайност от 1 до 3 часа.
-- Демонстрация със `List<IFragrance>`, сортиране по трайност, филтър над 10 часа, средна цена на `EauDeParfum` и парфюм(и) с най-висок `OilPercentage`. Всичко е с цикли, без LINQ.
+- Interface `IFragrance` with `GetAroma()` and `GetLongevity()` (1 to 24 hours).
+- Abstract class `Perfume` with `Brand`, `Name`, `Price`, `PrintInfo()` and abstract `GetCategory()`. It does not allow empty brand/name or negative or infinite price.
+- `EauDeParfum` with `OilPercentage` from 0 to 100: "Light" under 15, "Medium" from 15 to 20, "Intense" over 20.
+- `EauDeToilette` with `IsLimitedEdition`: "Limited edition" or "Standard".
+- `PerfumeTester` uses `IFragrance`, but does not inherit `Perfume`. It has `Guid Id`, `Notes` and longevity from 1 to 3 hours.
+- Demo with `List<IFragrance>`, sort by longevity, filter over 10 hours, average price of `EauDeParfum` and perfume(s) with highest `OilPercentage`. All with loops, no LINQ.
 
-Условието е в Classroom, „task-fragrance“.
+The task is in Classroom, "task-fragrance".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/Fragrance"
 dotnet run
 ```
 
-## Структура
+## Structure
 
 ```
 Fragrance/
-├── Fragrance.csproj   # настройки на проекта (net8.0, Exe)
-├── Program.cs         # интерфейсът, класовете и входната точка Main
+├── Fragrance.csproj   # project settings (net8.0, Exe)
+├── Program.cs         # the interface, the classes and the Main start point
 └── README.md
 ```
 
-Папките `bin/` и `obj/` се създават при build и не се качват в git.
+Folders `bin/` and `obj/` are made when you build and are not in git.

@@ -34,7 +34,7 @@ namespace Task_03_08
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Възрастта не може да е отрицателна.");
+                    throw new ArgumentException("Age can not be negative.");
                 }
                 age = value;
             }
@@ -47,7 +47,7 @@ namespace Task_03_08
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Заплатата не може да е отрицателна.");
+                    throw new ArgumentException("Salary can not be negative.");
                 }
                 salary = value;
             }
@@ -103,7 +103,7 @@ namespace Task_03_08
             {
                 if (value < 0)
                 {
-                    throw new ArgumentException("Възрастта не може да е отрицателна.");
+                    throw new ArgumentException("Age can not be negative.");
                 }
                 age = value;
             }
@@ -116,7 +116,7 @@ namespace Task_03_08
             {
                 if (value < 2 || value > 6)
                 {
-                    throw new ArgumentException("Оценката трябва да е от 2 до 6.");
+                    throw new ArgumentException("Grade must be from 2 to 6.");
                 }
                 grade = value;
             }
@@ -157,10 +157,10 @@ namespace Task_03_08
         {
             Persons<IPerson> persons = new Persons<IPerson>();
 
-            persons.Add(new HeadTeacher("Петър Иванов Георгиев", 50, 1, 2500, "has experience"));
-            persons.Add(new Teacher("Стоян Илиев Кирилов", 34, 2, 1500, "has experience"));
-            persons.Add(new Staff("Димитър Стоянов Иванов", 44, 3, 1000, "no experience"));
-            persons.Add(new Student("Илия Йорданов Димитров", 20, 6.00));
+            persons.Add(new HeadTeacher("Peter Ivanov Georgiev", 50, 1, 2500, "has experience"));
+            persons.Add(new Teacher("Stoyan Iliev Kirilov", 34, 2, 1500, "has experience"));
+            persons.Add(new Staff("Dimitar Stoyanov Ivanov", 44, 3, 1000, "no experience"));
+            persons.Add(new Student("Iliya Yordanov Dimitrov", 20, 6.00));
 
             int employees = 0;
             int students = 0;
@@ -169,11 +169,11 @@ namespace Task_03_08
             {
                 IPerson person = persons[i];
 
-                Console.Write(person.Name + "; " + person.Age + " г.; " + person.Role);
+                Console.Write(person.Name + "; " + person.Age + " years; " + person.Role);
 
                 if (person is IEmployee employee)
                 {
-                    Console.Write("; ID " + employee.ID + "; " + employee.Salary + " лв.; " + employee.Experience);
+                    Console.Write("; ID " + employee.ID + "; " + employee.Salary + " lv.; " + employee.Experience);
                     employees++;
                 }
 
@@ -187,9 +187,9 @@ namespace Task_03_08
             }
 
             Console.WriteLine();
-            Console.WriteLine("Общ брой: " + persons.Count);
-            Console.WriteLine("Служители: " + employees);
-            Console.WriteLine("Студенти: " + students);
+            Console.WriteLine("Total count: " + persons.Count);
+            Console.WriteLine("Employees: " + employees);
+            Console.WriteLine("Students: " + students);
         }
     }
 }

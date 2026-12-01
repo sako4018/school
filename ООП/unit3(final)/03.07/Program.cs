@@ -39,7 +39,7 @@ namespace Task_03_07
             {
                 if (value != list.Count)
                 {
-                    throw new InvalidOperationException("count не може да се променя ръчно.");
+                    throw new InvalidOperationException("count can not be changed by hand.");
                 }
             }
         }
@@ -52,7 +52,7 @@ namespace Task_03_07
             }
             else
             {
-                Console.WriteLine("Непозната дестинация за Paris: " + person.Destination + " (" + person.Name + " не е добавен)");
+                Console.WriteLine("Unknown destination for Paris: " + person.Destination + " (" + person.Name + " is not added)");
             }
         }
 
@@ -63,7 +63,7 @@ namespace Task_03_07
 
         public void Count()
         {
-            Console.WriteLine("Брой пътници за Paris: " + list.Count);
+            Console.WriteLine("Passengers count for Paris: " + list.Count);
         }
     }
 
@@ -78,7 +78,7 @@ namespace Task_03_07
             {
                 if (value != list.Count)
                 {
-                    throw new InvalidOperationException("count не може да се променя ръчно.");
+                    throw new InvalidOperationException("count can not be changed by hand.");
                 }
             }
         }
@@ -91,7 +91,7 @@ namespace Task_03_07
             }
             else
             {
-                Console.WriteLine("Непозната дестинация за Milano: " + person.Destination + " (" + person.Name + " не е добавен)");
+                Console.WriteLine("Unknown destination for Milano: " + person.Destination + " (" + person.Name + " is not added)");
             }
         }
 
@@ -102,7 +102,7 @@ namespace Task_03_07
 
         public void Count()
         {
-            Console.WriteLine("Брой пътници за Milano: " + list.Count);
+            Console.WriteLine("Passengers count for Milano: " + list.Count);
         }
     }
 
@@ -117,15 +117,15 @@ namespace Task_03_07
             milano.Count();
             Console.WriteLine();
 
-            paris.Add(new Person("Иван Петров", "Paris", "2026-12-01"));
-            paris.Add(new Person("Мария Георгиева", "Paris", "2026-12-05"));
-            milano.Add(new Person("Георги Димитров", "Milano", "2026-12-03"));
+            paris.Add(new Person("Ivan Petrov", "Paris", "2026-12-01"));
+            paris.Add(new Person("Maria Georgieva", "Paris", "2026-12-05"));
+            milano.Add(new Person("Georgi Dimitrov", "Milano", "2026-12-03"));
 
-            paris.Add(new Person("Стефан Илиев", "London", "2026-12-07"));
-            milano.Add(new Person("Анна Колева", "Paris", "2026-12-09"));
+            paris.Add(new Person("Stefan Iliev", "London", "2026-12-07"));
+            milano.Add(new Person("Anna Koleva", "Paris", "2026-12-09"));
             Console.WriteLine();
 
-            Console.WriteLine("Пътници за Paris:");
+            Console.WriteLine("Passengers for Paris:");
             for (int i = 0; i < paris.count; i++)
             {
                 Console.WriteLine("  " + paris[i]);
@@ -133,7 +133,7 @@ namespace Task_03_07
             paris.Count();
             Console.WriteLine();
 
-            Console.WriteLine("Пътници за Milano:");
+            Console.WriteLine("Passengers for Milano:");
             for (int i = 0; i < milano.count; i++)
             {
                 Console.WriteLine("  " + milano[i]);
@@ -151,7 +151,7 @@ namespace Task_03_07
             }
             catch (InvalidOperationException e)
             {
-                Console.WriteLine("Грешка: " + e.Message);
+                Console.WriteLine("Error: " + e.Message);
             }
         }
     }

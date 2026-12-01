@@ -25,7 +25,7 @@ namespace Task_02_15
 
         public virtual string GetInfo()
         {
-            return $"{Name} ({Type}), {Calories} kcal, {GetPrice():F2} лв.";
+            return $"{Name} ({Type}), {Calories} kcal, {GetPrice():F2} lv.";
         }
     }
 
@@ -33,7 +33,7 @@ namespace Task_02_15
     {
         bool isVegan;
 
-        public MainCourse(string name, decimal price, int calories, bool isVegan) : base(name, price, calories, "Основно")
+        public MainCourse(string name, decimal price, int calories, bool isVegan) : base(name, price, calories, "Main")
         {
             this.isVegan = isVegan;
         }
@@ -49,7 +49,7 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string vegan = isVegan ? "веган" : "не е веган";
+            string vegan = isVegan ? "vegan" : "not vegan";
             return $"{base.GetInfo()}, {vegan}";
         }
     }
@@ -58,7 +58,7 @@ namespace Task_02_15
     {
         bool hasSugar;
 
-        public Dessert(string name, decimal price, int calories, bool hasSugar) : base(name, price, calories, "Десерт")
+        public Dessert(string name, decimal price, int calories, bool hasSugar) : base(name, price, calories, "Dessert")
         {
             this.hasSugar = hasSugar;
         }
@@ -74,7 +74,7 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string sugar = hasSugar ? "със захар" : "без захар";
+            string sugar = hasSugar ? "with sugar" : "no sugar";
             return $"{base.GetInfo()}, {sugar}";
         }
     }
@@ -83,7 +83,7 @@ namespace Task_02_15
     {
         bool isAlcoholic;
 
-        public Drink(string name, decimal price, int calories, bool isAlcoholic) : base(name, price, calories, "Напитка")
+        public Drink(string name, decimal price, int calories, bool isAlcoholic) : base(name, price, calories, "Drink")
         {
             this.isAlcoholic = isAlcoholic;
         }
@@ -99,7 +99,7 @@ namespace Task_02_15
 
         public override string GetInfo()
         {
-            string alcohol = isAlcoholic ? "алкохолна" : "безалкохолна";
+            string alcohol = isAlcoholic ? "alcohol" : "no alcohol";
             return $"{base.GetInfo()}, {alcohol}";
         }
     }
@@ -126,12 +126,12 @@ namespace Task_02_15
 
         public void PrintOrderDetails()
         {
-            Console.WriteLine($"Поръчка на {CustomerName}:");
+            Console.WriteLine($"Order of {CustomerName}:");
             foreach (FoodItem item in Items)
             {
                 Console.WriteLine($"  {item.GetInfo()}");
             }
-            Console.WriteLine($"Обща сума: {GetTotalPrice():F2} лв.");
+            Console.WriteLine($"Total: {GetTotalPrice():F2} lv.");
         }
     }
 
@@ -149,16 +149,16 @@ namespace Task_02_15
 
             Order order = new Order();
 
-            Console.Write("Име: ");
+            Console.Write("Name: ");
             string customer = Console.ReadLine();
             while (string.IsNullOrWhiteSpace(customer))
             {
-                Console.Write("Името не може да е празно. Име: ");
+                Console.Write("Name cannot be empty. Name: ");
                 customer = Console.ReadLine();
             }
             order.CustomerName = customer.Trim();
 
-            Console.WriteLine("Меню:");
+            Console.WriteLine("Menu:");
             foreach (FoodItem item in menu.Values)
             {
                 Console.WriteLine($"  {item.GetInfo()}");
@@ -166,9 +166,9 @@ namespace Task_02_15
 
             while (true)
             {
-                Console.Write("Ястие (или 'стоп'): ");
+                Console.Write("Dish (or 'stop'): ");
                 string choice = Console.ReadLine();
-                if (choice == null || choice.Trim().ToLower() == "стоп")
+                if (choice == null || choice.Trim().ToLower() == "stop")
                 {
                     break;
                 }
@@ -176,11 +176,11 @@ namespace Task_02_15
                 if (menu.ContainsKey(choice))
                 {
                     order.AddItem(menu[choice]);
-                    Console.WriteLine($"Добавено: {menu[choice].Name}");
+                    Console.WriteLine($"Added: {menu[choice].Name}");
                 }
                 else
                 {
-                    Console.WriteLine("Няма такова ястие в менюто.");
+                    Console.WriteLine("No such dish in the menu.");
                 }
             }
 

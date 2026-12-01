@@ -87,8 +87,8 @@ namespace Task_02_10
                 if (manufacturer.Name == name)
                 {
                     found = true;
-                    Console.WriteLine($"Производител: {manufacturer.Name}, {manufacturer.Country}, {manufacturer.Address}, тел. {manufacturer.PhoneNumber}, факс {manufacturer.FaxNumber}");
-                    Console.WriteLine("Автомобили:");
+                    Console.WriteLine($"Manufacturer: {manufacturer.Name}, {manufacturer.Country}, {manufacturer.Address}, tel. {manufacturer.PhoneNumber}, fax {manufacturer.FaxNumber}");
+                    Console.WriteLine("Cars:");
                     foreach (Car car in cars)
                     {
                         if (car.Manufacturer == manufacturer)
@@ -100,7 +100,7 @@ namespace Task_02_10
             }
             if (!found)
             {
-                Console.WriteLine("Няма намерени части");
+                Console.WriteLine("No parts found");
             }
         }
 
@@ -112,12 +112,12 @@ namespace Task_02_10
                 if (part is EnginePart)
                 {
                     found = true;
-                    Console.WriteLine($"{part.Car.Manufacturer.Name} {part.Car.Model}: {part.PartName}, {part.Price:F2} лв.");
+                    Console.WriteLine($"{part.Car.Manufacturer.Name} {part.Car.Model}: {part.PartName}, {part.Price:F2} lv.");
                 }
             }
             if (!found)
             {
-                Console.WriteLine("Няма намерени части");
+                Console.WriteLine("No parts found");
             }
         }
 
@@ -129,12 +129,12 @@ namespace Task_02_10
                 if (part.Car.Manufacturer.Name == name)
                 {
                     found = true;
-                    Console.WriteLine($"{part.PartName} ({part.Car.Model}), {part.Price:F2} лв.");
+                    Console.WriteLine($"{part.PartName} ({part.Car.Model}), {part.Price:F2} lv.");
                 }
             }
             if (!found)
             {
-                Console.WriteLine("Няма намерени части");
+                Console.WriteLine("No parts found");
             }
         }
 
@@ -172,23 +172,23 @@ namespace Task_02_10
             parts.Add(bumper);
             parts.Add(fender);
 
-            Console.WriteLine("Търсене по Renault:");
+            Console.WriteLine("Search by Renault:");
             PrintManufacturer("Renault", manufacturers, cars);
             Console.WriteLine();
 
-            Console.WriteLine("Части за двигател:");
+            Console.WriteLine("Engine parts:");
             PrintEngineParts(parts);
             Console.WriteLine();
 
-            Console.WriteLine("Части на Renault:");
+            Console.WriteLine("Renault parts:");
             PrintPartsByManufacturer("Renault", parts);
             Console.WriteLine();
 
-            Console.WriteLine("Части на Toyota:");
+            Console.WriteLine("Toyota parts:");
             PrintPartsByManufacturer("Toyota", parts);
             Console.WriteLine();
 
-            Console.WriteLine("Един и същ обект Car за две части на Renault Clio:");
+            Console.WriteLine("Same Car object for two parts of Renault Clio:");
             Console.WriteLine(filter.Car == belt.Car);
         }
     }

@@ -1,19 +1,19 @@
 # Task_02_12
 
-Конзолно приложение на C# (.NET 8) за задача 02.12 „Театър“: наследяване (ООП).
+C# console app (.NET 8) for task 02.12 "Theatre": inheritance (OOP).
 
-## Задание
+## Task
 
-`Ticket` и `Discount_ticket` с 50% отстъпка при възраст под 20 или над 60. Програмата пита за представление и вид билет (`regular` или `discount`), за намаление пита за име и години, и спира с `exit`. Условието е в Classroom, „Задачки закачки“.
+`Ticket` and `Discount_ticket` with 50% discount for age under 20 or over 60. The program asks for a performance and ticket type (`regular` or `discount`), for discount it asks for name and age, and it stops with `exit`. The task is in Classroom, "Задачки закачки".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.12"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_02_12.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – класовете и входната точка `Main`
+- `Task_02_12.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the classes and the start point `Main`

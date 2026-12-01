@@ -1,19 +1,19 @@
 # Task_02_15
 
-Конзолно приложение на C# (.NET 8) за задача 02.15 „Food“: наследяване (ООП).
+C# console app (.NET 8) for task 02.15 "Food": inheritance (OOP).
 
-## Задание
+## Task
 
-`FoodItem` с наследниците `MainCourse` (веган -10%), `Dessert` (без захар +15%) и `Drink` (алкохолна +20%), `Order` и меню в `Dictionary`. Потребителят въвежда име и избира ястия до думата „стоп“, после се извеждат поръчката и общата сума. Условието е в Classroom, „Задачки закачки“.
+`FoodItem` with the child classes `MainCourse` (vegan -10%), `Dessert` (no sugar +15%) and `Drink` (alcohol +20%), `Order` and a menu in `Dictionary`. The user enters a name and chooses dishes until the word "stop", then the order and the total are printed. The task is in Classroom, "Задачки закачки".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.15"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_02_15.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – класовете и входната точка `Main`
+- `Task_02_15.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the classes and the start point `Main`

@@ -34,7 +34,6 @@ namespace Task7_PetClinic
                     }
                     else if (command == "Add")
                     {
-                        // Ако любимецът или клиниката не съществуват, ключът хвърля изключение
                         Pet pet = pets[parts[1]];
                         Clinic clinic = clinics[parts[2]];
                         Console.WriteLine(clinic.Add(pet));

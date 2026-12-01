@@ -23,7 +23,7 @@ namespace Task_02_12
 
         public virtual string GetTicketInfo()
         {
-            return $"Regular ticket price: {GetPrice():F2} лв., Performance: {PerformanceName}";
+            return $"Regular ticket price: {GetPrice():F2} lv., Performance: {PerformanceName}";
         }
     }
 
@@ -48,7 +48,7 @@ namespace Task_02_12
 
         public override string GetTicketInfo()
         {
-            return $"Discount ticket price: {GetPrice():F2} лв., Name: {name}, Age: {age}, Performance: {PerformanceName}";
+            return $"Discount ticket price: {GetPrice():F2} lv., Name: {name}, Age: {age}, Performance: {PerformanceName}";
         }
     }
 
@@ -141,7 +141,7 @@ namespace Task_02_12
             {
                 total = total + ticket.GetPrice();
             }
-            Console.WriteLine($"Tickets sold: {tickets.Count}, total: {total:F2} лв.");
+            Console.WriteLine($"Tickets sold: {tickets.Count}, total: {total:F2} lv.");
         }
     }
 }

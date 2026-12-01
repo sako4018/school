@@ -11,7 +11,7 @@ namespace Task_03_04
         {
             if (count < 0)
             {
-                throw new ArgumentOutOfRangeException("count", "Броят не може да е отрицателен.");
+                throw new ArgumentOutOfRangeException("count", "Count cannot be negative.");
             }
             Count = count;
         }
@@ -100,7 +100,7 @@ namespace Task_03_04
             int number;
             while (!int.TryParse(Console.ReadLine(), out number) || number < 0)
             {
-                Console.Write("Невалиден вход. Въведете неотрицателно цяло число: ");
+                Console.Write("Invalid input. Enter a whole number, not negative: ");
             }
             return number;
         }
@@ -109,13 +109,13 @@ namespace Task_03_04
         {
             Animal_Farms<Animal> farm = new Animal_Farms<Animal>();
 
-            int birds = ReadCount("Птици: ");
+            int birds = ReadCount("Birds: ");
             farm.Add(new Bird(birds));
 
-            int cows = ReadCount("Крави: ");
+            int cows = ReadCount("Cows: ");
             farm.Add(new Cow(cows));
 
-            int rabbits = ReadCount("Зайци: ");
+            int rabbits = ReadCount("Rabbits: ");
             farm.Add(new Rabbit(rabbits));
 
             double total = 0;

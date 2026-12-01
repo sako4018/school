@@ -1,19 +1,19 @@
 # Task_02_11
 
-Конзолно приложение на C# (.NET 8) за задача 02.11 „Библиотека“: наследяване (ООП).
+C# console app (.NET 8) for task 02.11 "Library": inheritance (OOP).
 
-## Задание
+## Task
 
-`Book` с наследниците `Book_Romance`, `Book_Crime`, `Book_Science`, статичен списък `AvailableBooks` и `Reader` с `StudentReader` и `RegularReader`. Заемането на вече взета книга връща `false`, а съобщенията на читателите се извеждат само след успешно заемане. Условието е в Classroom, „Задачки закачки“.
+`Book` with the child classes `Book_Romance`, `Book_Crime`, `Book_Science`, static list `AvailableBooks` and `Reader` with `StudentReader` and `RegularReader`. Taking a book that is already taken returns `false`, and the reader messages are printed only after a successful take. The task is in Classroom, "Задачки закачки".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/Inheritance indexers tasks/02.11"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_02_11.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – класовете и входната точка `Main`
+- `Task_02_11.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the classes and the start point `Main`

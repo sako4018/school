@@ -39,7 +39,6 @@ namespace Task4_Collection
             Console.WriteLine(items[index]);
         }
 
-        // Печата всички елементи на един ред. Курсорът (index) не се променя.
         public void PrintAll()
         {
             string line = "";
@@ -54,7 +53,6 @@ namespace Task4_Collection
             Console.WriteLine(line);
         }
 
-        // Собствен итератор с yield return
         public IEnumerator<T> GetEnumerator()
         {
             for (int i = 0; i < items.Count; i++)

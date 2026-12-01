@@ -18,7 +18,7 @@ namespace Task_03_09
         {
             if (double.IsNaN(money) || double.IsInfinity(money) || money < 0)
             {
-                throw new ArgumentException("Началният баланс трябва да е краен и неотрицателен.");
+                throw new ArgumentException("Start balance must be finite and not negative.");
             }
             this.name = name;
             this.money = money;
@@ -28,7 +28,7 @@ namespace Task_03_09
         {
             if (double.IsNaN(amount) || double.IsInfinity(amount) || amount <= 0)
             {
-                Console.WriteLine(name + ": невалидна сума " + amount);
+                Console.WriteLine(name + ": invalid amount " + amount);
                 return false;
             }
             return true;
@@ -51,7 +51,7 @@ namespace Task_03_09
             }
             if (decrement > money)
             {
-                Console.WriteLine(name + ": недостатъчна наличност за теглене на " + decrement.ToString("F2"));
+                Console.WriteLine(name + ": not enough money to withdraw " + decrement.ToString("F2"));
                 return;
             }
             money = money - decrement;
@@ -97,21 +97,21 @@ namespace Task_03_09
         {
             Generic<Person> clients = new Generic<Person>();
 
-            clients.Add(new Person("Иван Петров", 100));
-            clients.Add(new Person("Мария Георгиева", 2500.50));
-            clients.Add(new Person("Георги Димитров", 0));
+            clients.Add(new Person("Ivan Petrov", 100));
+            clients.Add(new Person("Maria Georgieva", 2500.50));
+            clients.Add(new Person("Georgi Dimitrov", 0));
 
-            Console.WriteLine("Клиенти в началото:");
+            Console.WriteLine("Clients at the start:");
             clients.PrintAll();
             Console.WriteLine();
 
             clients[0].deposit(50);
             clients[0].withdraw(30);
-            Console.WriteLine("След deposit(50) и withdraw(30):");
+            Console.WriteLine("After deposit(50) and withdraw(30):");
             Console.WriteLine(clients[0]);
             Console.WriteLine();
 
-            Console.WriteLine("Невалидни операции:");
+            Console.WriteLine("Invalid operations:");
             clients[0].withdraw(200);
             clients[0].deposit(0);
             clients[0].withdraw(-10);
@@ -121,9 +121,9 @@ namespace Task_03_09
             Console.WriteLine();
 
             clients[1].withdraw(500);
-            Console.WriteLine("Всички клиенти накрая:");
+            Console.WriteLine("All clients at the end:");
             clients.PrintAll();
-            Console.WriteLine("Общо клиенти: " + clients.Count);
+            Console.WriteLine("Total clients: " + clients.Count);
         }
     }
 }

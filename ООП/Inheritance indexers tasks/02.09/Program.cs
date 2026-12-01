@@ -96,7 +96,7 @@ namespace Task_02_09
             for (int i = 0; i < machine.Count; i++)
             {
                 ParkingEntry entry = machine[i];
-                Console.WriteLine($"Номер: {entry.VehicleNumber}, минути: {entry.Minutes}, цена: {entry.Price:F2} лв.");
+                Console.WriteLine($"Number: {entry.VehicleNumber}, minutes: {entry.Minutes}, price: {entry.Price:F2} lv.");
             }
         }
 
@@ -105,11 +105,11 @@ namespace Task_02_09
             try
             {
                 machine.AddEntry(vehicleNumber, minutes);
-                Console.WriteLine($"{minutes} минути: приет");
+                Console.WriteLine($"{minutes} minutes: accepted");
             }
             catch (ArgumentException e)
             {
-                Console.WriteLine($"{minutes} минути: отхвърлен ({e.Message})");
+                Console.WriteLine($"{minutes} minutes: rejected ({e.Message})");
             }
         }
 
@@ -121,26 +121,26 @@ namespace Task_02_09
             FillMachine(carMachine);
             FillMachine(busMachine);
 
-            Console.WriteLine("Автомобили (3.00 лв./час):");
+            Console.WriteLine("Cars (3.00 lv./hour):");
             PrintMachine(carMachine);
             Console.WriteLine();
-            Console.WriteLine("Автобуси (6.00 лв./час):");
+            Console.WriteLine("Buses (6.00 lv./hour):");
             PrintMachine(busMachine);
             Console.WriteLine();
 
             ParkingMachineForCar testCar = new ParkingMachineForCar();
             ParkingMachineForBus testBus = new ParkingMachineForBus();
             int[] minutesList = { 30, 60, 180 };
-            Console.WriteLine("Цени по минути:");
+            Console.WriteLine("Prices by minutes:");
             for (int i = 0; i < minutesList.Length; i++)
             {
                 testCar.AddEntry(1000 + i, minutesList[i]);
                 testBus.AddEntry(1000 + i, minutesList[i]);
-                Console.WriteLine($"{minutesList[i]} мин: автомобил {testCar[i].Price:F2} лв., автобус {testBus[i].Price:F2} лв.");
+                Console.WriteLine($"{minutesList[i]} min: car {testCar[i].Price:F2} lv., bus {testBus[i].Price:F2} lv.");
             }
             Console.WriteLine();
 
-            Console.WriteLine("Двойно четене на запис 0:");
+            Console.WriteLine("Reading entry 0 two times:");
             ParkingEntry first = carMachine[0];
             ParkingEntry second = carMachine[0];
             Console.WriteLine($"{first.VehicleNumber}, {first.Minutes}, {first.Price:F2}");
@@ -148,7 +148,7 @@ namespace Task_02_09
             Console.WriteLine($"Count: {carMachine.Count}");
             Console.WriteLine();
 
-            Console.WriteLine("Проверка на границите:");
+            Console.WriteLine("Check the limits:");
             TryAdd(carMachine, 2000, 29);
             TryAdd(carMachine, 2000, 181);
             Console.WriteLine($"Count: {carMachine.Count}");
@@ -158,7 +158,7 @@ namespace Task_02_09
             }
             catch (ArgumentOutOfRangeException)
             {
-                Console.WriteLine("Индекс Count: отхвърлен");
+                Console.WriteLine("Index Count: rejected");
             }
         }
     }

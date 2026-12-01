@@ -1,21 +1,21 @@
 # Task_03_10
 
-Конзолно приложение на C# (.NET 8) за задача 03.10 „IVehicle“ от unit 3: шаблонни типове (ООП).
+C# console app (.NET 8) for task 03.10 "IVehicle" from unit 3: generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейс `IVehicle`, класове `Bicycle` и `Car` с промяна на скоростта и колекция `Generic<T>`.
+Interface `IVehicle`, classes `Bicycle` and `Car` with speed change and collection `Generic<T>`.
 
-Програмата събира велосипеди и коли в `Generic<IVehicle>`, променя скоростта им с `speedUp` и `applyBrakes` (не пада под 0) и извежда информацията. Условието е в Classroom, „final tasks(unit 3)“.
+The program puts bicycles and cars in `Generic<IVehicle>`, changes their speed with `speedUp` and `applyBrakes` (not under 0) and prints the info. The full task is in Classroom, "final tasks(unit 3)".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.10"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_10.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Task_03_10.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

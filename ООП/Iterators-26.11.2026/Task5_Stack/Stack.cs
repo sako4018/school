@@ -29,7 +29,6 @@ namespace Task5_Stack
             return last;
         }
 
-        // Обхожда от върха към дъното, без да премахва
         public IEnumerator<T> GetEnumerator()
         {
             for (int i = items.Count - 1; i >= 0; i--)

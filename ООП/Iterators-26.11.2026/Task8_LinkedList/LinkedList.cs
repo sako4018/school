@@ -11,7 +11,6 @@ namespace Task8_LinkedList
 
         public int Count { get; private set; }
 
-        // Добавя в края
         public void Add(T item)
         {
             Node<T> node = new Node<T>(item);
@@ -29,7 +28,6 @@ namespace Task8_LinkedList
             Count++;
         }
 
-        // Премахва първото съвпадение. Връща true само ако е премахнат елемент.
         public bool Remove(T item)
         {
             Node<T> previous = null;
@@ -41,7 +39,6 @@ namespace Task8_LinkedList
                 {
                     if (previous == null)
                     {
-                        // Махаме първия възел
                         head = current.Next;
                     }
                     else
@@ -51,7 +48,6 @@ namespace Task8_LinkedList
 
                     if (current == tail)
                     {
-                        // Махаме последния възел
                         tail = previous;
                     }
 

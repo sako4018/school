@@ -18,7 +18,7 @@ namespace Task_03_10
         {
             if (speed < 0)
             {
-                throw new ArgumentException("Скоростта не може да е отрицателна.");
+                throw new ArgumentException("Speed can not be negative.");
             }
             this.speed = speed;
             this.gear = gear;
@@ -28,7 +28,7 @@ namespace Task_03_10
         {
             if (increment < 0)
             {
-                Console.WriteLine("Bicycle: отрицателна промяна " + increment + " се отхвърля");
+                Console.WriteLine("Bicycle: negative change " + increment + " is rejected");
                 return;
             }
             speed = speed + increment;
@@ -38,7 +38,7 @@ namespace Task_03_10
         {
             if (decrement < 0)
             {
-                Console.WriteLine("Bicycle: отрицателна промяна " + decrement + " се отхвърля");
+                Console.WriteLine("Bicycle: negative change " + decrement + " is rejected");
                 return;
             }
             speed = speed - decrement;
@@ -63,7 +63,7 @@ namespace Task_03_10
         {
             if (speed < 0)
             {
-                throw new ArgumentException("Скоростта не може да е отрицателна.");
+                throw new ArgumentException("Speed can not be negative.");
             }
             this.speed = speed;
             this.gear = gear;
@@ -73,7 +73,7 @@ namespace Task_03_10
         {
             if (increment < 0)
             {
-                Console.WriteLine("Car: отрицателна промяна " + increment + " се отхвърля");
+                Console.WriteLine("Car: negative change " + increment + " is rejected");
                 return;
             }
             speed = speed + increment;
@@ -83,7 +83,7 @@ namespace Task_03_10
         {
             if (decrement < 0)
             {
-                Console.WriteLine("Car: отрицателна промяна " + decrement + " се отхвърля");
+                Console.WriteLine("Car: negative change " + decrement + " is rejected");
                 return;
             }
             speed = speed - decrement;
@@ -129,7 +129,7 @@ namespace Task_03_10
             vehicles.Add(new Car(60, 4));
             vehicles.Add(new Bicycle(5, 1));
 
-            Console.WriteLine("В началото:");
+            Console.WriteLine("At the start:");
             for (int i = 0; i < vehicles.Count; i++)
             {
                 Console.WriteLine(vehicles[i]);
@@ -138,28 +138,28 @@ namespace Task_03_10
 
             IVehicle first = vehicles[0];
             first.speedUp(5);
-            Console.WriteLine("След speedUp(5): " + first);
+            Console.WriteLine("After speedUp(5): " + first);
 
             first.applyBrakes(20);
-            Console.WriteLine("След applyBrakes(20): " + first);
+            Console.WriteLine("After applyBrakes(20): " + first);
 
             first.speedUp(0);
-            Console.WriteLine("След speedUp(0): " + first);
+            Console.WriteLine("After speedUp(0): " + first);
 
             first.speedUp(-5);
             first.applyBrakes(-5);
-            Console.WriteLine("След отрицателни промени: " + first);
+            Console.WriteLine("After negative changes: " + first);
             Console.WriteLine();
 
             vehicles[1].speedUp(40);
             vehicles[1].applyBrakes(30);
 
-            Console.WriteLine("Накрая:");
+            Console.WriteLine("At the end:");
             for (int i = 0; i < vehicles.Count; i++)
             {
                 Console.WriteLine(vehicles[i]);
             }
-            Console.WriteLine("Общо превозни средства: " + vehicles.Count);
+            Console.WriteLine("Total vehicles: " + vehicles.Count);
         }
     }
 }

@@ -1,21 +1,21 @@
 # Task_03_08
 
-Конзолно приложение на C# (.NET 8) за задача 03.08 „Служители и студенти“ от unit 3: шаблонни типове (ООП).
+C# console app (.NET 8) for task 03.08 "Employees and students" from unit 3: generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейси `IPerson` и `IEmployee`, класове `HeadTeacher`, `Teacher`, `Staff`, `Student` и колекция `Persons<T>`.
+Interfaces `IPerson` and `IEmployee`, classes `HeadTeacher`, `Teacher`, `Staff`, `Student` and collection `Persons<T>`.
 
-Програмата събира служителите и студента в `Persons<IPerson>` и ги извежда. Данните за служител (`ID`, `Salary`, `Experience`) и за студент (`Grade`) се взимат с `is`. Условието е в Classroom, „final tasks(unit 3)“.
+The program puts the employees and the student in `Persons<IPerson>` and prints them. Employee data (`ID`, `Salary`, `Experience`) and student data (`Grade`) are taken with `is`. The full task is in Classroom, "final tasks(unit 3)".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.08"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_08.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Task_03_08.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

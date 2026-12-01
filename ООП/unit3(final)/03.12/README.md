@@ -1,12 +1,12 @@
 # Task_03_12
 
-Конзолно приложение на C# (.NET 8) за задача 03.12 „Обобщение - упражнение“ от unit 3: шаблонни типове (ООП).
+C# console app (.NET 8) for task 03.12 "Generics - exercise" from unit 3: generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейси `IAnimal` и `IMammal`, класове `Snake`, `Lion`, `Bird` и `ConstrainByInterface<T>` с ограничение `where T : IAnimal`.
+Interfaces `IAnimal` and `IMammal`, classes `Snake`, `Lion`, `Bird` and `ConstrainByInterface<T>` with the rule `where T : IAnimal`.
 
-Програмата няма вход. Изход:
+The program has no input. Output:
 
 ```text
 Snake has got tail
@@ -14,16 +14,16 @@ Lion has got tail and baby_mammal
 Bird has got beak
 ```
 
-Пълното условие е в Classroom, „final tasks(unit 3)“.
+The full task is in Classroom, "final tasks(unit 3)".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.12"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_12.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Task_03_12.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

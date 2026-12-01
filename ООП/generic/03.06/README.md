@@ -1,21 +1,21 @@
 # Task_03_06
 
-Конзолно приложение на C# (.NET 8) за задача 03.06 „Упражнение за шаблони“: шаблонни типове (ООП).
+Console app in C# (.NET 8) for task 03.06 "Generics exercise": generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейси `IAnimal`, `IMammal` и `Animal_food`, класове `Bird` и `Cow` и колекция `Generic_class<T>` с индексатор само за четене. Всички обекти се пазят в `Generic_class<IAnimal>` и се обхождат с `for`. Видът се разпознава с `is Bird` и `is Cow`, а `IsBabyMammal` и `Animal_food` се четат само след проверка с `is`. Условието е в Classroom, „Generics tasks“.
+Interfaces `IAnimal`, `IMammal` and `Animal_food`, classes `Bird` and `Cow` and collection `Generic_class<T>` with read only indexer. All objects are in `Generic_class<IAnimal>` and we go through them with `for`. The type is found with `is Bird` and `is Cow`, and `IsBabyMammal` and `Animal_food` are read only after check with `is`. The task is in Classroom, "Generics tasks".
 
-Програмата няма вход. Показва и празна колекция, и невалиден индекс.
+The program has no input. It shows an empty collection and a wrong index too.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/generic/03.06"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_06.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – интерфейсите, класовете и входната точка `Main`
+- `Task_03_06.csproj` - project file (.NET 8, console app)
+- `Program.cs` - the interfaces, the classes and the `Main` start point

@@ -9,7 +9,6 @@ namespace HeroesGame
     {
         protected static Random random = new Random();
 
-        // name, attack, shield, health, battlesWon, totalAttacks, magicalItem и magicalPower
         private string _name;
         private int _attack;
         private int _shield;
@@ -79,7 +78,6 @@ namespace HeroesGame
                 target.Health = Math.Max(0, target.Health - damage);
                 if(before > 0 && target.Health == 0)
                 {
-                    //
                     BattleWon += 1;
                     return true;
                 }
@@ -109,10 +107,9 @@ namespace HeroesGame
 
         public static Hero Duel(Hero hero1, Hero hero2)
         {
-            // Ако и двамата нанасят 0 щета, двубоят е равен
             if(hero1.CalculateDamage(hero2) == 0 && hero2.CalculateDamage(hero1) == 0)
             {
-                Console.WriteLine("Равенство: и двамата нанасят 0 щета.");
+                Console.WriteLine("Draw. Both do 0 damage.");
                 return null;
             }
             Hero attacker = hero1;
@@ -121,10 +118,10 @@ namespace HeroesGame
             {
                 int dmg = attacker.CalculateDamage(defender);
                 bool won = attacker.Attack(defender);
-                Console.WriteLine($"{attacker.Name} нанася {dmg} щета. {defender.Name} има {defender.Health} здраве.");
+                Console.WriteLine($"{attacker.Name} does {dmg} damage. {defender.Name} has {defender.Health} health.");
                 if (won)
                 {
-                    Console.WriteLine($"Победител: {attacker.Name}");
+                    Console.WriteLine($"Winner: {attacker.Name}");
                     return attacker;
                 }
                 (attacker, defender) = (defender, attacker);
@@ -211,7 +208,7 @@ namespace HeroesGame
         public Knight PromoteToKnight()
         {
         if (BattleWon < 3)
-            throw new InvalidOperationException("Нужни са 3 победи за рицарско звание.");
+            throw new InvalidOperationException("You need 3 wins to be a knight.");
         return new Knight(this);
         }
 
@@ -222,20 +219,19 @@ namespace HeroesGame
     {
         static void Main(string[] args)
         {
-            LowRankKnight candidate = new LowRankKnight("Кандидат");
-            Knight playerKnight = null;   // попълва се след повишаването
+            LowRankKnight candidate = new LowRankKnight("Candidate");
+            Knight playerKnight = null;
 
             while (true)
             {
-                Console.WriteLine("1 - Рицар срещу магьосник");
-                Console.WriteLine("2 - Двубой за рицарско звание");
-                Console.WriteLine("0 - Край");
+                Console.WriteLine("1 - Knight vs wizard");
+                Console.WriteLine("2 - Duel for knight rank");
+                Console.WriteLine("0 - End");
                 string choice = Console.ReadLine();
 
                 if (choice == "0") break;
                 else if (choice == "1")
                 {
-                    // След повишаването играта продължава с върнатия рицар
                     Knight knight;
                     if (playerKnight != null)
                     {
@@ -244,10 +240,10 @@ namespace HeroesGame
                     }
                     else
                     {
-                        knight = new Knight("Рицар");
+                        knight = new Knight("Knight");
                     }
 
-                    Wizard wizard = new Wizard("Магьосник", "Жезъл");
+                    Wizard wizard = new Wizard("Wizard", "Staff");
                     wizard.UseMagicalItem();
 
                     Hero winner = Hero.Duel(knight, wizard);
@@ -262,31 +258,31 @@ namespace HeroesGame
                 {
                     if (playerKnight != null)
                     {
-                        Console.WriteLine("Вече имаш рицарско звание.");
+                        Console.WriteLine("You are already a knight.");
                         playerKnight.Show();
                     }
                     else
                     {
-                        LowRankKnight opponent = new LowRankKnight("Противник");
+                        LowRankKnight opponent = new LowRankKnight("Opponent");
                         bool won = candidate.BattleForKnight(opponent);
                         if (won)
                         {
-                            Console.WriteLine($"Спечели двубоя. Победи: {candidate.CalculateBatttleWon()} от 3");
+                            Console.WriteLine($"You won the duel. Wins: {candidate.CalculateBatttleWon()} of 3");
                         }
                         else
                         {
-                            Console.WriteLine($"Няма победа. Победи: {candidate.CalculateBatttleWon()} от 3");
+                            Console.WriteLine($"No win. Wins: {candidate.CalculateBatttleWon()} of 3");
                         }
 
                         if (candidate.CalculateBatttleWon() >= 3)
                         {
                             playerKnight = candidate.PromoteToKnight();
-                            Console.WriteLine("Получи рицарско звание!");
+                            Console.WriteLine("You are a knight now!");
                             playerKnight.Show();
                         }
                     }
                 }
-                else Console.WriteLine("Невалиден избор.");
+                else Console.WriteLine("Invalid choice.");
             }
         }
     }

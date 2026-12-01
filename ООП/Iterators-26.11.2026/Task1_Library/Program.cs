@@ -13,18 +13,17 @@ namespace Task1_Library
             Library libraryOne = new Library();
             Library libraryTwo = new Library(bookOne, bookTwo, bookThree);
 
-            // Проверка: колко книги има във всяка библиотека
             int countOne = 0;
             foreach (Book book in libraryOne)
             {
                 countOne++;
             }
-            Console.WriteLine("libraryOne: " + countOne + " книги");
+            Console.WriteLine("libraryOne: " + countOne + " books");
 
             Console.WriteLine("libraryTwo:");
             foreach (Book book in libraryTwo)
             {
-                Console.WriteLine(book.Title + " (" + book.Year + "), автори: " + book.Authors.Count);
+                Console.WriteLine(book.Title + " (" + book.Year + "), authors: " + book.Authors.Count);
             }
         }
     }

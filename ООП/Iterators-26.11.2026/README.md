@@ -1,31 +1,31 @@
-# Итератори - упражнение (ООП, 04.05)
+# Iterators - exercise (OOP, 04.05)
 
-Решения на 8-те задачи от упражнението "Итератори" (учебна редакция 04.05 и оригиналът от ИТ кариера).
-Всяка задача е отделно конзолно приложение (`net8.0`).
+Solutions of the 8 tasks from the exercise "Iterators" (school version 04.05 and the original from IT Career).
+Every task is a separate console app (`net8.0`).
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "Task3_ListyIterator"
 dotnet run
 ```
 
-Задачи 3-8 четат входа от конзолата (както е в условието). Задачи 1 и 2 имат фиксиран пример в `Main`.
+Tasks 3-8 read the input from the console (like in the task). Tasks 1 and 2 have a fixed example in `Main`.
 
-## Задачи
+## Tasks
 
-| Папка | Задача |
+| Folder | Task |
 |---|---|
-| `Task1_Library` | `Book` и `Library` с `params` |
-| `Task2_LibraryIterator` | Ръчен итератор `LibraryIterator` (вложен клас) |
+| `Task1_Library` | `Book` and `Library` with `params` |
+| `Task2_LibraryIterator` | Own iterator `LibraryIterator` (nested class) |
 | `Task3_ListyIterator` | `ListyIterator<T>`: Create, Move, HasNext, Print |
-| `Task4_Collection` | `ListyIterator<T>` като `IEnumerable<T>` (`yield return`) и `PrintAll` |
-| `Task5_Stack` | Собствен `Stack<T>` с обхождане от върха към дъното |
-| `Task6_Frog` | "Жабче": `Lake`, четни индекси нагоре, нечетни надолу |
-| `Task7_PetClinic` | Клиника за домашни любимци (допълнителна задача) |
-| `Task8_LinkedList` | Собствен свързан списък `LinkedList<T>` (допълнителна задача) |
+| `Task4_Collection` | `ListyIterator<T>` as `IEnumerable<T>` (`yield return`) and `PrintAll` |
+| `Task5_Stack` | Own `Stack<T>` that goes from the top to the bottom |
+| `Task6_Frog` | "Frog": `Lake`, even indexes go up, odd indexes go down |
+| `Task7_PetClinic` | Pet clinic (extra task) |
+| `Task8_LinkedList` | Own linked list `LinkedList<T>` (extra task) |
 
-## Бележки
+## Notes
 
-- Следва се учебната редакция: `Book.Authors` е `List<string>`, а курсорът на `LibraryIterator` започва от -1.
-- В задача 7 командата `Create Pet` не печата нищо, а грешките се печатат като `Invalid Operation!`.
+- I follow the school version: `Book.Authors` is `List<string>`, and the cursor of `LibraryIterator` starts from -1.
+- In task 7 the command `Create Pet` prints nothing, and the errors are printed as `Invalid Operation!`.

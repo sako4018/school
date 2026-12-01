@@ -1,21 +1,21 @@
 # Task_03_07
 
-Конзолно приложение на C# (.NET 8) за задача 03.07 „Самолетни полети“ от unit 3: шаблонни типове (ООП).
+C# console app (.NET 8) for task 03.07 "Airplane flights" from unit 3: generic types (OOP).
 
-## Задание
+## Task
 
-Интерфейс `IAirplane_flight`, клас `Person` и колекции `Paris<T>` и `Milano<T>` за пътници според дестинацията.
+Interface `IAirplane_flight`, class `Person` and collections `Paris<T>` and `Milano<T>` for passengers by destination.
 
-Програмата добавя пътници в `Paris<Person>` и `Milano<Person>` според дестинацията, отхвърля непозната дестинация и извежда пътниците и броя им. Условието е в Classroom, „final tasks(unit 3)“.
+The program adds passengers to `Paris<Person>` and `Milano<Person>` by destination, rejects unknown destination and prints the passengers and their count. The full task is in Classroom, "final tasks(unit 3)".
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "$HOME/Desktop/Developer/училище/ООП/unit3(final)/03.07"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Task_03_07.csproj` – проектният файл (.NET 8, конзолно приложение)
-- `Program.cs` – входна точка с метода `Main`
+- `Task_03_07.csproj` - project file (.NET 8, console app)
+- `Program.cs` - start point with the `Main` method

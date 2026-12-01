@@ -1,15 +1,15 @@
 # Heroes Game
 
-Конзолно приложение на C# (.NET 8) по ООП.
+Console app in C# (.NET 8) for OOP.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "~/Desktop/Developer/училище/ООП/Heroes Game"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `HeroesGame.csproj` - настройки на проекта (`net8.0`, конзолно приложение)
-- `Program.cs` - входна точка (`Main`)
+- `HeroesGame.csproj` - project settings (`net8.0`, console app)
+- `Program.cs` - start point (`Main`)

@@ -23,7 +23,6 @@ namespace Task2_LibraryIterator
             return GetEnumerator();
         }
 
-        // Вложен клас - ръчен итератор
         private class LibraryIterator : IEnumerator<Book>
         {
             private List<Book> books;
@@ -65,7 +64,6 @@ namespace Task2_LibraryIterator
 
             public void Dispose()
             {
-                // Няма какво да се освобождава
             }
         }
     }

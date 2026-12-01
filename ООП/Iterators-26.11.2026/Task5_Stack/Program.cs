@@ -13,7 +13,6 @@ namespace Task5_Stack
             {
                 if (line.StartsWith("Push"))
                 {
-                    // "Push 1, 2, 3" -> махаме "Push" и разделяме по запетая
                     string numbers = line.Substring(4);
                     string[] parts = numbers.Split(',');
                     foreach (string part in parts)
@@ -36,7 +35,6 @@ namespace Task5_Stack
                 line = Console.ReadLine();
             }
 
-            // Обхождаме стека два пъти
             for (int round = 0; round < 2; round++)
             {
                 foreach (int number in stack)
