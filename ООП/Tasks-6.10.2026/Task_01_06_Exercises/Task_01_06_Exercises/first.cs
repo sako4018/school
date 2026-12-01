@@ -1,31 +1,47 @@
-using System.Formats.Asn1;
-using System.Security.Cryptography.X509Certificates;
+class Question
+{
+    protected string text;
+    protected int maxPoints;
+    protected int points;
 
-class Questions
-{   
-    string[] answears;
-
-    public void Ask()
+    public Question(string text, int maxPoints)
     {
-        for (int i = 1; i <= 5; i++)
-        {
-            
-            System.Console.WriteLine($"question: {i}");
-            answears[i] = Console.ReadLine();
-
-        }
+        this.text = text;
+        this.maxPoints = maxPoints;
+        points = 0;
     }
-    public void grade()
+
+    public virtual void Ask()
     {
-        int count = 1;
-        for (int i = 1; i <= 5; i++)
+    }
+
+    public int Grade()
+    {
+        return points;
+    }
+}
+
+class YesNoQuestion : Question
+{
+    private bool correctAnswer;
+
+    public YesNoQuestion(string text, int maxPoints, bool correctAnswer) : base(text, maxPoints)
+    {
+        this.correctAnswer = correctAnswer;
+    }
+
+    public override void Ask()
+    {
+        Console.Write($"{text} (yes/no): ");
+        string answer = Console.ReadLine().Trim().ToLower();
+        bool userAnswer = answer == "yes";
+        if (userAnswer == correctAnswer)
         {
-            if(answears[i] != null)
-            {
-                count++;
-            }
+            points = maxPoints;
         }
-        System.Console.WriteLine($"Your grade is: {count}");
-        
+        else
+        {
+            points = 0;
+        }
     }
 }

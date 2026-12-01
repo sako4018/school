@@ -1,35 +1,29 @@
-using System.Dynamic;
-using Microsoft.Win32.SafeHandles;
-
 class Time
 {
-    private int _hour;
-    private int _minutes;
-    private int _seconds;
-
-    public int Hour{get;set;}
-    public int Minutes{get;set;}
-    public int Seconds{get;set;}
+    private int hour;
+    private int minutes;
+    private int seconds;
 
     public Time()
     {
-        
+        hour = 0;
+        minutes = 0;
+        seconds = 0;
     }
+
     public Time(int hour, int minutes, int seconds)
     {
-        if ((hour <=23 && hour >= 0) && (minutes < 60 && minutes > 0) && (seconds < 60 && seconds > 0)))
+        if (hour < 0 || hour > 23 || minutes < 0 || minutes > 59 || seconds < 0 || seconds > 59)
         {
-            Hour = hour;
-            Minutes = minutes;
-            Seconds = seconds;
+            throw new ArgumentException("Wrong time.");
         }
+        this.hour = hour;
+        this.minutes = minutes;
+        this.seconds = seconds;
     }
-    public void Display(Time time, int hour, int minute, int second)
-    {
-        if( hour < 10 )
-        {
-            System.Console.WriteLine($"{hour}:{minute}:{second}");
 
-        }
+    public void Display()
+    {
+        Console.WriteLine($"{hour:D2}:{minutes:D2}:{seconds:D2}");
     }
 }
