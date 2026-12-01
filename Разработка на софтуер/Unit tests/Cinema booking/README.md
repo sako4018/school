@@ -1,32 +1,32 @@
 # Cinema booking
 
-Тестване на резервации за кино (C#, .NET 10, NUnit) — задача „03.11 Тестване на резервации за кино“.
+Testing of cinema booking (C#, .NET 10, NUnit). Task "03.11 Testing cinema booking".
 
-## Какво има
-- `MovieTicketBooking.cs` — оригиналният клас с оставени грешки и двата нови метода `CancelBooking` и `GetTotalSales`.
-- `MovieTicketBookingTests.cs` — unit тестове (NUnit).
-- `Program.cs` — конзолно приложение с меню (резервация, отказ, цена, свободни места, продажби).
+## What is inside
+- `MovieTicketBooking.cs` - the original class with the bugs left in it and the two new methods `CancelBooking` and `GetTotalSales`.
+- `MovieTicketBookingTests.cs` - unit tests (NUnit).
+- `Program.cs` - console app with menu (book, cancel, price, free seats, sales).
 
-## Намерени грешки (не са поправени, както е по условие; описани са в unit тестовете)
-1. Няма проверка за празно/null име на филм.
-2. Няма проверка за отрицателна цена.
-3. `isPremium` не се използва в `CalculatePrice`.
-4. Цената се закръгля до 1 знак вместо до 2.
-5. `GetAvailableSeats` не изважда резервираните места.
-6. `BookedSeats` е публичен списък и може да се променя отвън.
+## Bugs found (not fixed, like the task says. They are shown in the unit tests)
+1. No check for empty/null movie name.
+2. No check for negative price.
+3. `isPremium` is not used in `CalculatePrice`.
+4. Price is rounded to 1 digit, not 2.
+5. `GetAvailableSeats` does not remove the booked seats.
+6. `BookedSeats` is a public list and can be changed from outside.
 
-Тестовете за тези 6 грешки **падат нарочно** — така се вижда, че грешките съществуват.
+The tests for these 6 bugs **fail on purpose**. So we can see the bugs are there.
 
-## Приети допускания (условието не ги уточнява)
-- Premium билетът трябва да струва повече от обикновения (колко точно — не е определено).
-- Цената се закръгля до 2 знака, 12.345 -> 12.35.
-- `GetTotalSales` = брой резервирани места x базова цена; откази не се броят.
-- Отказ на невалидно място -> `ArgumentException`; на нерезервирано -> `InvalidOperationException`.
+## Things I assumed (the task does not say)
+- Premium ticket must cost more than normal one (how much is not defined).
+- Price is rounded to 2 digits, 12.345 -> 12.35.
+- `GetTotalSales` = number of booked seats x base price. Cancelled seats are not counted.
+- Cancel of invalid seat -> `ArgumentException`. Cancel of not booked seat -> `InvalidOperationException`.
 
-## Как се пуска
+## How to run
 ```bash
 cd "Cinema booking"
-dotnet test   # тестове
-dotnet run    # конзолното приложение
+dotnet test   # tests
+dotnet run    # console app
 ```
-Резултат от тестовете: 17 минават, 6 падат (грешките от оригиналния код).
+Test result: 17 pass, 6 fail (the bugs from the original code).

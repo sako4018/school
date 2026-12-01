@@ -7,7 +7,6 @@ class Program
         Presentation presentation = new Presentation();
         presentation.Present();
 
-        //
         Console.ReadKey();
     }
 }

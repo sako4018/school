@@ -1,11 +1,10 @@
 namespace Vacation.Models;
 
-// Model - тук са данните и изчисленията. Тук няма Console.WriteLine!
 public class Model
 {
     public decimal Money { get; private set; }
     public string Season { get; private set; }
-    public string Place { get; private set; }   // къде ще почиваме (пълни се след Calculate)
+    public string Place { get; private set; }
 
     public Model(decimal money, string season)
     {
@@ -18,7 +17,6 @@ public class Model
     {
     }
 
-    // Проверява дали парите и сезонът са правилни
     public bool IsValid()
     {
         if ((Money >= 10 && Money <= 5000) && (Season.ToLower() == "winter" || Season.ToLower() == "summer"))
@@ -31,7 +29,6 @@ public class Model
         }
     }
 
-    // Връща колко пари ще се похарчат и запомня къде (Place)
     public decimal Calculate()
     {
         if (Season.ToLower() == "summer" && (Money >= 10 && Money <= 100))

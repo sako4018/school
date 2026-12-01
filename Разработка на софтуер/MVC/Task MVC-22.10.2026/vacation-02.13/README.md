@@ -1,23 +1,23 @@
 # Vacation
 
-ASP.NET Core MVC проект (.NET 8) за задачата „почивка“ (vacation-02.13). Създаден е като шаблона „ASP.NET Core Web App (Model-View-Controller)“ във Visual Studio.
+ASP.NET Core MVC project (.NET 8) for the task "vacation" (vacation-02.13). It is made with the template "ASP.NET Core Web App (Model-View-Controller)" in Visual Studio.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "vacation-02.13/Vacation"
 dotnet run
 ```
 
-След това отвори адреса, който се показва в терминала (напр. `http://localhost:5xxx`).
+Then open the address from the terminal (for example `http://localhost:5xxx`).
 
-Във VS Code: `code "vacation-02.13"`
+In VS Code: `code "vacation-02.13"`
 
-## Структура
+## Structure
 
-- `Vacation.sln` – solution файлът
-- `Vacation/Controllers/` – контролерите (`HomeController`)
-- `Vacation/Models/` – моделите
-- `Vacation/Views/` – изгледите (Razor `.cshtml`)
-- `Vacation/wwwroot/` – статични файлове (CSS, JS, Bootstrap)
-- `Vacation/Program.cs` – стартиране и настройка на приложението
+- `Vacation.sln` - the solution file
+- `Vacation/Controllers/` - the controllers (`HomeController`)
+- `Vacation/Models/` - the models
+- `Vacation/Views/` - the views (Razor `.cshtml`)
+- `Vacation/wwwroot/` - static files (CSS, JS, Bootstrap)
+- `Vacation/Program.cs` - starts and sets up the app

@@ -1,14 +1,14 @@
 # ConsoleApp
 
-Конзолно приложение на C# (.NET 8). Засега само изписва `Hello World!`.
+C# console app (.NET 8). For now it only has a small test code.
 
-## Как се пуска
+## How to run
 
 ```bash
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Program.cs` – входна точка (`Main`)
-- `ConsoleApp.csproj` – настройки на проекта (`net8.0`)
+- `Program.cs` - start point (`Main`)
+- `ConsoleApp.csproj` - project settings (`net8.0`)

@@ -11,8 +11,6 @@ public class MovieTicketBookingTests
         booking = new MovieTicketBooking("Dune", 10, 12.345m);
     }
 
-    // ---------- Тестове, които трябва да минават ----------
-
     [Test]
     public void Constructor_ValidData_SetsProperties()
     {
@@ -54,22 +52,20 @@ public class MovieTicketBookingTests
         Assert.Throws<ArgumentException>(() => booking.CalculatePrice(0, false));
     }
 
-    // ---------- Тестове, които откриват грешки в оригиналния код ----------
-
     [Test]
-    public void Constructor_NullName_Throws() // грешка 1
+    public void Constructor_NullName_Throws()
     {
         Assert.Throws<ArgumentException>(() => new MovieTicketBooking(null!, 10, 10m));
     }
 
     [Test]
-    public void Constructor_NegativePrice_Throws() // грешка 2
+    public void Constructor_NegativePrice_Throws()
     {
         Assert.Throws<ArgumentException>(() => new MovieTicketBooking("Dune", 10, -5m));
     }
 
     [Test]
-    public void CalculatePrice_Premium_CostsMoreThanStandard() // грешка 3
+    public void CalculatePrice_Premium_CostsMoreThanStandard()
     {
         decimal standard = booking.CalculatePrice(2, false);
         decimal premium = booking.CalculatePrice(2, true);
@@ -77,27 +73,25 @@ public class MovieTicketBookingTests
     }
 
     [Test]
-    public void CalculatePrice_RoundsToTwoDecimals() // грешка 4
+    public void CalculatePrice_RoundsToTwoDecimals()
     {
-        // 12.345 * 1 = 12.345 -> очакваме 12.35 (закръгляне встрани от нулата), не 12.3
+
         Assert.That(booking.CalculatePrice(1, false), Is.EqualTo(12.35m));
     }
 
     [Test]
-    public void GetAvailableSeats_AfterBooking_DecreasesByOne() // грешка 5
+    public void GetAvailableSeats_AfterBooking_DecreasesByOne()
     {
         booking.BookSeat(1);
         Assert.That(booking.GetAvailableSeats(), Is.EqualTo(9));
     }
 
     [Test]
-    public void BookedSeats_CannotBeChangedFromOutside() // грешка 6
+    public void BookedSeats_CannotBeChangedFromOutside()
     {
         booking.BookedSeats.Add(99);
         Assert.That(booking.BookedSeats, Does.Not.Contain(99));
     }
-
-    // ---------- Тестове за новите методи ----------
 
     [Test]
     public void CancelBooking_BookedSeat_RemovesIt()

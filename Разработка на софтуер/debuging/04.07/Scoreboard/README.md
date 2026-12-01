@@ -1,21 +1,21 @@
 # Scoreboard (04.07)
 
-Конзолно приложение (C#, .NET 8) за упражнение по дебъгване: класиране на играчи с команди add, show, top, search, average и quit.
+Console app (C#, .NET 8) for a debugging exercise: scoreboard of players with commands add, show, top, search, average and quit.
 
-Началният код е от задачата и съдържа умишлени грешки, които трябва да се намерят и поправят. До всеки променен ред се добавя коментар.
+The start code is from the task and has mistakes on purpose. You need to find and fix them.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "Scoreboard"
 dotnet run
 ```
 
-## Структура
+## Structure
 
 ```
 Scoreboard/
-├── Scoreboard.csproj   # настройки на проекта (net8.0)
-├── Program.cs  # началният код
+├── Scoreboard.csproj   # project settings (net8.0)
+├── Program.cs  # start code
 └── README.md
 ```

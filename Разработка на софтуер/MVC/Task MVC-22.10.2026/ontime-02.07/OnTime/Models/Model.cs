@@ -6,7 +6,7 @@ public class Model
     public int ExamMinute { get; private set; }
     public int ArriveHour { get; private set; }
     public int ArriveMinute { get; private set; }
-    public string Details { get; private set; }   // втори ред (пълни се в Calculate)
+    public string Details { get; private set; }
 
     public Model(int examHour, int examMinute, int arriveHour, int arriveMinute)
     {
@@ -38,7 +38,7 @@ public class Model
 
     public string Calculate()
     {
-        // Всичко в минути от началото на деня
+
         int exam = ExamHour * 60 + ExamMinute;
         int arrive = ArriveHour * 60 + ArriveMinute;
         int difference = exam - arrive;   

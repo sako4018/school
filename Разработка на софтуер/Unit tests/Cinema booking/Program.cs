@@ -20,7 +20,6 @@ public class Program
             Console.Write("Choice: ");
             string choice = Console.ReadLine();
 
-            // Всяка команда е в try, за да се виждат грешките от класа
             try
             {
                 if (choice == "1")

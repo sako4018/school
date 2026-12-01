@@ -7,7 +7,6 @@ public class Presentation
 
     public void Present()
     {
-        //
         Console.Write("Enter the month of your stay (May, June, July, August, September, October): ");
         string month = Console.ReadLine().Trim();
         Console.Write("Enter the type of accommodation (Studio, Apartment): ");

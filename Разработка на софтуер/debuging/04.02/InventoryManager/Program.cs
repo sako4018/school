@@ -22,19 +22,18 @@ class InventoryManager
         if (quantity < 0)
         {
             Console.WriteLine("Quantity cannot be negative");
-            return; // 
+            return;
         }
         items.Add(new InventoryItem(name, quantity)); 
     }
 
     public void RemoveItem(string name)
     {
-        // 
         for (int i = items.Count - 1; i >= 0; i--)
         {
             if (items[i].Name == name)
             {
-                items.RemoveAt(i); //
+                items.RemoveAt(i);
             }
         }
     }
@@ -42,7 +41,7 @@ class InventoryManager
     public void DisplayItems()
     {
         Console.WriteLine("Inventory:");
-        for (int i = 0; i < items.Count; i++) // 
+        for (int i = 0; i < items.Count; i++)
         {
             Console.WriteLine(items[i].Name + " - " + items[i].Quantity);
         }

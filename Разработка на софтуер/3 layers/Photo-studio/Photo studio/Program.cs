@@ -12,7 +12,6 @@ namespace Photo_studio
         {
             Presentation presentation = new Presentation();
             presentation.Present();
-            //
             Console.ReadKey();
         }
     }

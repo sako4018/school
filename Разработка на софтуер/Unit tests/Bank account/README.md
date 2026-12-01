@@ -1,15 +1,15 @@
 # BankAccount
 
-Конзолно приложение (C#, .NET 8) за упражнение по unit тестове.
+Console app (C#, .NET 8) for practice with unit tests.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "BankAccount"
 dotnet run
 ```
 
-## Структура
+## Structure
 
-- `Program.cs` - входна точка на програмата (`Main`)
-- `BankAccount.csproj` - настройки на проекта
+- `Program.cs` - start point of the program (`Main`)
+- `BankAccount.csproj` - project settings

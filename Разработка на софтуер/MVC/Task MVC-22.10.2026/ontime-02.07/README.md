@@ -1,27 +1,27 @@
 # OnTime
 
-Конзолно приложение с MVC (.NET 8) за задачата „Навреме за изпит“ (ontime-02.07).
+Console app with MVC (.NET 8) for the task "On time for the exam" (ontime-02.07).
 
-Програмата чете час и минута на изпита и час и минута на пристигане (4 цели числа, всяко на отделен ред) и показва дали студентът е подранил, пристигнал навреме или закъснял.
+The program reads exam hour and minute and arrive hour and minute (4 whole numbers, each on a new line). It shows if the student is early, on time or late.
 
-| Условие | Първи ред |
+| Condition | First line |
 | --- | --- |
-| Пристигане след началото | Late |
-| Точно в началото или до 30 минути по-рано | On time |
-| Повече от 30 минути по-рано | Early |
+| Arrives after the start | Late |
+| Exactly at the start or up to 30 minutes before | On time |
+| More than 30 minutes before | Early |
 
-Ако разликата не е 0, има и втори ред: `mm minutes before/after the start` (под час) или `hh:mm hours before/after the start` (час или повече). При грешен час или минута се показва `Invalid input!`.
+If the difference is not 0, there is a second line: `mm minutes before/after the start` (under one hour) or `hh:mm hours before/after the start` (one hour or more). If hour or minute is wrong, it shows `Invalid input!`.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "ontime-02.07/OnTime"
 dotnet run
 ```
 
-## Пример
+## Example
 
-| Вход | Изход |
+| Input | Output |
 | --- | --- |
 | 9, 30, 9, 50 | Late<br>20 minutes after the start |
 | 9, 00, 8, 30 | On time<br>30 minutes before the start |
@@ -29,9 +29,9 @@ dotnet run
 | 9, 00, 10, 30 | Late<br>1:30 hours after the start |
 | 10, 00, 10, 00 | On time |
 
-## Структура
+## Structure
 
-- `OnTime/Models/Model.cs` – данните, проверката (`IsValid`) и сметката (`Calculate`)
-- `OnTime/Views/View.cs` – чете от конзолата (`GetValues`) и показва резултата (`ShowVal`, `ShowError`)
-- `OnTime/Controllers/Controller.cs` – `Run()` свързва View и Model
-- `OnTime/Program.cs` – пуска Controller
+- `OnTime/Models/Model.cs` - the data, the check (`IsValid`) and the calculation (`Calculate`)
+- `OnTime/Views/View.cs` - reads from the console (`GetValues`) and shows the result (`ShowVal`, `ShowError`)
+- `OnTime/Controllers/Controller.cs` - `Run()` connects View and Model
+- `OnTime/Program.cs` - starts the Controller

@@ -1,21 +1,21 @@
 # AdventureGame (04.03)
 
-Конзолно приложение (C#, .NET 8) за упражнение по дебъгване: игра на карта 5x5 с команди up, down, left, right и quit.
+Console app (C#, .NET 8) for a debugging exercise: a game on 5x5 map with commands up, down, left, right and quit.
 
-Началният код е от задачата и съдържа умишлени грешки, които трябва да се намерят и поправят. До всеки променен ред се добавя коментар.
+The start code is from the task and has mistakes on purpose. You need to find and fix them.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "AdventureGame"
 dotnet run
 ```
 
-## Структура
+## Structure
 
 ```
 AdventureGame/
-├── AdventureGame.csproj   # настройки на проекта (net8.0)
-├── Program.cs  # началният код
+├── AdventureGame.csproj   # project settings (net8.0)
+├── Program.cs  # start code
 └── README.md
 ```

@@ -1,21 +1,21 @@
 # StudentGrades (04.06)
 
-Конзолно приложение (C#, .NET 8) за упражнение по дебъгване: въвеждане на брой и стойности на оценки и изчисляване на средната оценка.
+Console app (C#, .NET 8) for a debugging exercise: enter number of grades and the grades, then count the average grade.
 
-Началният код е от задачата и съдържа умишлени грешки, които трябва да се намерят и поправят. До всеки променен ред се добавя коментар.
+The start code is from the task and has mistakes on purpose. You need to find and fix them.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "StudentGrades"
 dotnet run
 ```
 
-## Структура
+## Structure
 
 ```
 StudentGrades/
-├── StudentGrades.csproj   # настройки на проекта (net8.0)
-├── Program.cs  # началният код
+├── StudentGrades.csproj   # project settings (net8.0)
+├── Program.cs  # start code
 └── README.md
 ```

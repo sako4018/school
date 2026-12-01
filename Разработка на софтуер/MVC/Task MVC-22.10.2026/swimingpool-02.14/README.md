@@ -1,23 +1,23 @@
 # SwimmingPool
 
-ASP.NET Core MVC проект (.NET 8) за задачата „плувен басейн“ (swimingpool-02.14). Създаден е като шаблона „ASP.NET Core Web App (Model-View-Controller)“ във Visual Studio.
+ASP.NET Core MVC project (.NET 8) for the task "swimming pool" (swimingpool-02.14). It is made with the template "ASP.NET Core Web App (Model-View-Controller)" in Visual Studio.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "swimingpool-02.14/SwimmingPool"
 dotnet run
 ```
 
-След това отвори адреса, който се показва в терминала (напр. `http://localhost:5xxx`).
+Then open the address from the terminal (for example `http://localhost:5xxx`).
 
-Във VS Code: `code "swimingpool-02.14"`
+In VS Code: `code "swimingpool-02.14"`
 
-## Структура
+## Structure
 
-- `SwimmingPool.sln` – solution файлът
-- `SwimmingPool/Controllers/` – контролерите (`HomeController`)
-- `SwimmingPool/Models/` – моделите
-- `SwimmingPool/Views/` – изгледите (Razor `.cshtml`)
-- `SwimmingPool/wwwroot/` – статични файлове (CSS, JS, Bootstrap)
-- `SwimmingPool/Program.cs` – стартиране и настройка на приложението
+- `SwimmingPool.sln` - the solution file
+- `SwimmingPool/Controllers/` - the controllers (`HomeController`)
+- `SwimmingPool/Models/` - the models
+- `SwimmingPool/Views/` - the views (Razor `.cshtml`)
+- `SwimmingPool/wwwroot/` - static files (CSS, JS, Bootstrap)
+- `SwimmingPool/Program.cs` - starts and sets up the app

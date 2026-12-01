@@ -1,21 +1,21 @@
 # InventoryManager
 
-Конзолно приложение (C#, .NET 8) за упражнение по дебъгване. Програмата управлява прост склад: добавя продукти, премахва продукти и ги показва.
+Console app (C#, .NET 8) for a debugging exercise. The program is a simple store: it adds items, removes items and shows them.
 
-Началният код съдържа умишлени грешки, които трябва да се намерят и поправят.
+The start code has mistakes on purpose. You need to find and fix them.
 
-## Как се пуска
+## How to run
 
 ```bash
 cd "InventoryManager"
 dotnet run
 ```
 
-## Структура
+## Structure
 
 ```
 InventoryManager/
-├── InventoryManager.csproj   # настройки на проекта (net8.0)
-├── Program.cs                # класовете InventoryItem, InventoryManager и Program
+├── InventoryManager.csproj   # project settings (net8.0)
+├── Program.cs                # classes InventoryItem, InventoryManager and Program
 └── README.md
 ```
