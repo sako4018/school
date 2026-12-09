@@ -1,4 +1,3 @@
-# Задача 4: тест на модула point_module (moduleTestPoint)
 from point_module import Point
 
 

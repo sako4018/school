@@ -1,4 +1,3 @@
-# Задача 5: клас Student с dunder методи
 class Student:
     def __init__(self, name, student_id):
         self.name = name

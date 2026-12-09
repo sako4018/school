@@ -30,6 +30,6 @@ print(f"Сметка на {account.account_holder_name} (№ {account.account_nu
 
 account.deposit(500)
 account.withdraw(200)
-account.withdraw(1000)  # няма достатъчно пари
+account.withdraw(1000) 
 
 print(f"Краен баланс: {account.get_balance():.2f} лв.")
