@@ -6,6 +6,7 @@ class Program
         Console.WriteLine("Do this: Task1!");
         Thread.Sleep(1000);
     }
+    
     public static void DoTask2()
     {
         System.Console.WriteLine("Do this: Task2!");
