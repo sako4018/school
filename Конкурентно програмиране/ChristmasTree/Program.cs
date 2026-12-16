@@ -32,7 +32,10 @@ namespace ChristmasTree
                 new Thread(Lights) { Name = "Lights" },
                 new Thread(Star) { Name = "Star" },
                 new Thread(Fire) { Name = "Fire" },
-                new Thread(Render) { Name = "Render" }
+                new Thread(Render) { Name = "Render" },
+                // двете нишки вървят едновременно: едната пали светлините, другата пише пожелание
+                new Thread(PowerOn) { Name = "PowerOn" },
+                new Thread(Wish) { Name = "Wish" }
             };
 
             for (int i = 0; i < threads.Length; i++)
@@ -167,6 +170,74 @@ namespace ChristmasTree
                     }
                 }
                 Thread.Sleep(100);
+            }
+        }
+
+        // Пали светлините една по една: лампичките, после звездата, накрая огъня
+        static void PowerOn()
+        {
+            Wait(500);
+            int count;
+            lock (scene.Lock)
+            {
+                count = scene.Ornaments.Count;
+            }
+
+            for (int i = 0; i < count && running; i++)
+            {
+                lock (scene.Lock)
+                {
+                    scene.LitCount = i + 1;
+                }
+                Thread.Sleep(80);
+            }
+
+            Wait(400);
+            lock (scene.Lock)
+            {
+                scene.StarLit = true;
+            }
+
+            Wait(600);
+            lock (scene.Lock)
+            {
+                scene.FireLit = true;
+            }
+            // Всичко свети, нишката е свършила работата си и приключва
+        }
+
+        // Изписва пожеланието буква по буква, после го трие и започва отначало
+        static void Wish()
+        {
+            string message = Scene.WishMessage;
+            while (running)
+            {
+                for (int i = 1; i <= message.Length && running; i++)
+                {
+                    lock (scene.Lock)
+                    {
+                        scene.WishText = message.Substring(0, i);
+                    }
+                    Thread.Sleep(120);
+                }
+
+                Wait(4000);
+                lock (scene.Lock)
+                {
+                    scene.WishText = "";
+                }
+                Wait(800);
+            }
+        }
+
+        // Чака, но на малки парчета, за да спре веднага при изход
+        static void Wait(int milliseconds)
+        {
+            int waited = 0;
+            while (running && waited < milliseconds)
+            {
+                Thread.Sleep(50);
+                waited += 50;
             }
         }
 

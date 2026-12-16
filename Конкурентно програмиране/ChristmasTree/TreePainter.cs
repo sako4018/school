@@ -99,7 +99,8 @@ static class TreePainter
         for (int i = 0; i < s.Ornaments.Count; i++)
         {
             Ornament o = s.Ornaments[i];
-            if (o.On)
+            // PowerOn пали лампичките една по една: първите LitCount светят
+            if (i < s.LitCount && o.On)
             {
                 s.Put(o.X, o.Y, '●', Scene.LightColors[o.ColorIndex]);
             }
@@ -118,7 +119,30 @@ static class TreePainter
             }
         }
 
-        // 4. Звезда
+        // 4. Звезда (докато не е запалена, е тъмна)
+        if (!s.StarLit)
+        {
+            s.Put(Scene.CenterX, 1, '★', 240);
+        }
+        else
+        {
+            DrawStar(s);
+        }
+
+        // 5. Подаръци
+        int c0 = Scene.CenterX;
+        Box(s, c0 - 23, 5, 2, 24, 36, 222, true);
+        Box(s, c0 - 17, 6, 3, 24, 160, 255, false);
+        Box(s, c0 - 16, 4, 1, 21, 214, 160, true);
+        Box(s, c0 - 10, 5, 2, 24, 93, 221, true);
+        Box(s, c0 + 4, 6, 3, 24, 33, 221, false);
+        Box(s, c0 + 5, 4, 1, 21, 167, 255, true);
+        Box(s, c0 + 11, 5, 2, 24, 78, 167, true);
+    }
+
+    // Светеща звезда, която мига
+    static void DrawStar(Scene s)
+    {
         int starColor = 226;
         if (s.StarFrame % 2 == 1)
         {
@@ -131,16 +155,6 @@ static class TreePainter
             s.Put(Scene.CenterX + 2, 1, '-', 229);
             s.Put(Scene.CenterX, 0, '|', 229);
         }
-
-        // 5. Подаръци
-        int c0 = Scene.CenterX;
-        Box(s, c0 - 23, 5, 2, 24, 36, 222, true);
-        Box(s, c0 - 17, 6, 3, 24, 160, 255, false);
-        Box(s, c0 - 16, 4, 1, 21, 214, 160, true);
-        Box(s, c0 - 10, 5, 2, 24, 93, 221, true);
-        Box(s, c0 + 4, 6, 3, 24, 33, 221, false);
-        Box(s, c0 + 5, 4, 1, 21, 167, 255, true);
-        Box(s, c0 + 11, 5, 2, 24, 78, 167, true);
     }
 
     // Подарък с лента и по желание фиба

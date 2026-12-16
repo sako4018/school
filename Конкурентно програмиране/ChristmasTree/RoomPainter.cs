@@ -110,7 +110,8 @@ static class RoomPainter
         {
             for (int i = 0; i < 7; i++)
             {
-                if (s.FlameChars[k, i] != '\0')
+                // огънят се вижда чак когато PowerOn го запали
+                if (s.FireLit && s.FlameChars[k, i] != '\0')
                 {
                     s.Put(53 + i, 24 - k, s.FlameChars[k, i], s.FlameColorsGrid[k, i]);
                 }

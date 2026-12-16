@@ -25,6 +25,15 @@ namespace ChristmasTree
         public List<Ornament> Ornaments = new List<Ornament>();
         public int StarFrame = 0;
 
+        // Какво е запалила нишката PowerOn
+        public int LitCount = 0;        // колко лампички светят
+        public bool StarLit = false;
+        public bool FireLit = false;
+
+        // Пожеланието, което нишката Wish изписва буква по буква
+        public const string WishMessage = "Весела Коледа и щастлива Нова година!";
+        public string WishText = "";
+
         // Огънят в камината: [ред отдолу нагоре 0..3, колона 0..6]; '\0' = празно
         public char[,] FlameChars = new char[4, 7];
         public int[,] FlameColorsGrid = new int[4, 7];
@@ -115,6 +124,21 @@ namespace ChristmasTree
 
             RoomPainter.Paint(this);
             TreePainter.Paint(this);
+            DrawWish();
+        }
+
+        // Пожеланието на пода под елхата, с мигащ курсор докато се пише
+        void DrawWish()
+        {
+            int x = (Width - WishMessage.Length) / 2;
+            int y = GroundRow + 2;
+            // празно място за целия надпис, за да не минава линията на пода през него
+            PutText(x - 1, y, new string(' ', WishMessage.Length + 2), 255);
+            PutText(x, y, WishText, 222);
+            if (WishText.Length < WishMessage.Length)
+            {
+                Put(x + WishText.Length, y, '_', 222);
+            }
         }
 
         // Превръща буфера в един низ с ANSI цветове, за да се изпише наведнъж
