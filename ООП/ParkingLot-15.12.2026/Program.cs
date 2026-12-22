@@ -75,15 +75,24 @@ namespace ParkingLot
                 }
 
                 Console.WriteLine();
+                Console.Write("Натисни Enter за продължаване...");
+                Console.ReadLine();
+                Console.Clear();
             }
 
-            Console.WriteLine("Общ приход за деня: " + parking.Income + " лв.");
+            Console.WriteLine("Общ приход за деня: " + parking.Income + " €");
             Console.WriteLine("Създадени превозни средства: " + Vehicle.CreatedCount);
         }
 
         private static void PrintMenu(ParkingLot<Vehicle> parking)
         {
             Console.WriteLine("=== ПАРКИНГ (свободни: " + parking.FreeSpots + "/" + parking.Capacity + ") ===");
+            Console.WriteLine("Празни места: Large " + parking.GetFreeSpots(VehicleSize.Large) + "/" + parking.GetTotalSpots(VehicleSize.Large)
+                + ", Medium " + parking.GetFreeSpots(VehicleSize.Medium) + "/" + parking.GetTotalSpots(VehicleSize.Medium)
+                + ", Small " + parking.GetFreeSpots(VehicleSize.Small) + "/" + parking.GetTotalSpots(VehicleSize.Small));
+            Console.WriteLine("Могат да влязат: мотори " + parking.CanFit(VehicleSize.Small)
+                + ", коли " + parking.CanFit(VehicleSize.Medium)
+                + ", тирове " + parking.CanFit(VehicleSize.Large));
             Console.WriteLine("1. Паркирай");
             Console.WriteLine("2. Изкарай (сметка)");
             Console.WriteLine("3. Покажи всички");
@@ -146,7 +155,7 @@ namespace ParkingLot
             int hours = int.Parse(Ask("Колко часа е стояла: "));
 
             decimal fee = parking.Leave(plate, hours);
-            Console.WriteLine("Сметка: " + fee + " лв. Довиждане!");
+            Console.WriteLine("Сметка: " + fee + " € Довиждане!");
         }
 
         private static void ShowAll(ParkingLot<Vehicle> parking)
@@ -184,7 +193,7 @@ namespace ParkingLot
             }
 
             electric.Charge();
-            Console.WriteLine(vehicle.Plate + " е заредена до " + electric.BatteryPercent + "% (+10 лв. към сметката).");
+            Console.WriteLine(vehicle.Plate + " е заредена до " + electric.BatteryPercent + "% (+10 € към сметката).");
         }
 
         private static void ShowSpot(ParkingLot<Vehicle> parking)

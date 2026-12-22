@@ -51,6 +51,46 @@ namespace ParkingLot
             get { return spots.Length - plateToSpot.Count; }
         }
 
+        public int GetFreeSpots(VehicleSize size)
+        {
+            int count = 0;
+            for (int i = 0; i < spots.Length; i++)
+            {
+                if (spotSizes[i] == size && spots[i] == null)
+                {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        public int GetTotalSpots(VehicleSize size)
+        {
+            int count = 0;
+            for (int i = 0; i < spots.Length; i++)
+            {
+                if (spotSizes[i] == size)
+                {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        // Колко превозни средства от този размер още могат да влязат (по едно на място).
+        public int CanFit(VehicleSize size)
+        {
+            int count = 0;
+            for (int i = 0; i < spots.Length; i++)
+            {
+                if (spots[i] == null && spotSizes[i] >= size)
+                {
+                    count++;
+                }
+            }
+            return count;
+        }
+
         public T this[int number]
         {
             get
