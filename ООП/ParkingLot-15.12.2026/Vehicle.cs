@@ -7,7 +7,6 @@ namespace ParkingLot
         private string plate;
         private string owner;
 
-        // static - общ брояч за всички създадени превозни средства
         public static int CreatedCount { get; private set; }
 
         protected Vehicle(string plate, string owner)
@@ -43,10 +42,8 @@ namespace ParkingLot
             }
         }
 
-        // Всеки наследник казва какъв е размерът му
         public abstract VehicleSize Size { get; }
 
-        // Всеки наследник смята таксата по свой начин
         public abstract decimal CalculateFee(int hours);
 
         public virtual string GetInfo()

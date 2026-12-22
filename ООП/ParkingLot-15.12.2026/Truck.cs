@@ -30,13 +30,11 @@ namespace ParkingLot
             get { return VehicleSize.Large; }
         }
 
-        // 5 лв. на час + 1 лв. на всеки тон товар
         public override decimal CalculateFee(int hours)
         {
             return hours * 5m + (decimal)LoadTons;
         }
 
-        // Допълваме общата информация от базовия клас
         public override string GetInfo()
         {
             return base.GetInfo() + ", товар: " + LoadTons + " т";

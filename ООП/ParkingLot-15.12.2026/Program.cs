@@ -11,7 +11,6 @@ namespace ParkingLot
             Console.OutputEncoding = Encoding.UTF8;
             Console.InputEncoding = Encoding.UTF8;
 
-            // 2 малки, 3 средни и 1 голямо място
             ParkingLot<Vehicle> parking = new ParkingLot<Vehicle>(2, 3, 1);
 
             while (true)
@@ -23,7 +22,6 @@ namespace ParkingLot
                     break;
                 }
 
-                // Всички грешки от класовете се хващат тук, за да не спира програмата
                 try
                 {
                     if (choice == "1")
@@ -154,7 +152,6 @@ namespace ParkingLot
         private static void ShowAll(ParkingLot<Vehicle> parking)
         {
             int count = 0;
-            // Работи заради IEnumerable и yield return в ParkingLot
             foreach (Vehicle vehicle in parking)
             {
                 Console.WriteLine("Място " + parking.GetSpotNumber(vehicle.Plate) + ": " + vehicle.GetInfo());
@@ -179,7 +176,6 @@ namespace ParkingLot
             string plate = Ask("Регистрационен номер: ");
             Vehicle vehicle = parking.Find(plate);
 
-            // Проверяваме дали превозното средство имплементира IElectric
             IElectric electric = vehicle as IElectric;
             if (electric == null)
             {
@@ -195,7 +191,6 @@ namespace ParkingLot
         {
             int number = int.Parse(Ask("Номер на място (1-" + parking.Capacity + "): "));
 
-            // Използва индексатора parking[number]
             Vehicle vehicle = parking[number];
             string size = parking.GetSpotSize(number).ToString();
 

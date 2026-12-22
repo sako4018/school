@@ -33,7 +33,6 @@ dotnet run
 | Generic клас с ограничение | `ParkingLot<T> where T : Vehicle` |
 | Индексатор | `parking[5]` в `ParkingLot` |
 | `IEnumerable<T>` и `yield return` | `foreach` в опция 3 минава само през заетите места |
-| `Dictionary` | номер → място в `ParkingLot` |
 | `static` | `Vehicle.CreatedCount` |
 | `try` / `catch` | менюто в `Program.cs` хваща всички грешки |
 

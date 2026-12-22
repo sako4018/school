@@ -2,7 +2,6 @@ using System;
 
 namespace ParkingLot
 {
-    // Наследява Car и едновременно имплементира интерфейса IElectric
     public class ElectricCar : Car, IElectric
     {
         private int batteryPercent;
@@ -37,7 +36,6 @@ namespace ParkingLot
             wasCharged = true;
         }
 
-        // Паркингът е с 50% отстъпка, но зареждането струва 10 лв.
         public override decimal CalculateFee(int hours)
         {
             decimal fee = base.CalculateFee(hours) / 2;

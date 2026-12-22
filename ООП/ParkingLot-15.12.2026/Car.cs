@@ -12,7 +12,6 @@ namespace ParkingLot
             get { return VehicleSize.Medium; }
         }
 
-        // 2 лв. на час
         public override decimal CalculateFee(int hours)
         {
             return hours * 2m;
