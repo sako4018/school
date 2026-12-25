@@ -6,7 +6,16 @@ namespace Task1
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello World!");
+            int arraySize = Convert.ToInt32(Console.ReadLine());
+            int[] numbers = new int[arraySize];
+            for (int i = 0; i <arraySize; i++)
+            {
+                numbers[i] = 5*i+2;
+                Console.WriteLine(numbers[i]);
+            }   
+            Console.WriteLine("");
+
+            Console.ReadKey();
         }
     }
 }
