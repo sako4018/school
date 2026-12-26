@@ -18,6 +18,7 @@ namespace Task1
                     value++;
                     Console.Write(nums[i, j] + " ");
                 }
+                Console.WriteLine();
             }
             Console.WriteLine();
  
